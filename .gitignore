@@ -5,3 +5,4 @@ node_modules/
 app/data/snapshots.json
 app/data/usage.json
 app/data/live-cache.json
+app/evals/runs/
