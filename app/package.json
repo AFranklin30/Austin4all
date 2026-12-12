@@ -1,0 +1,8 @@
+{
+  "name": "austin4all",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Multilingual navigator for City of Austin resources, powered by Tavily",
+  "scripts": { "start": "node server.js" }
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Austin4all</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="phone">
+    <header>
+      <div class="brand">
+        <strong>Austin4all</strong>
+        <span id="tagline" data-i18n="tagline"></span>
+      </div>
+      <label class="lang">
+        <span class="sr-only">Language</span>
+        <select id="lang">
+          <option value="en">English</option>
+          <option value="es">Español</option>
+          <option value="vi">Tiếng Việt</option>
+          <option value="zh">简体中文</option>
+          <option value="ar">العربية</option>
+        </select>
+      </label>
+    </header>
+
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="chat" class="active" data-i18n="tabChat"></button>
+      <button role="tab" data-tab="check" data-i18n="tabCheck"></button>
+      <button role="tab" data-tab="updates" data-i18n="tabUpdates"></button>
+    </nav>
+
+    <!-- Chat -->
+    <section id="chat" class="panel active">
+      <div id="messages" aria-live="polite"></div>
+      <div class="chips" id="chips"></div>
+      <form id="chatForm">
+        <input id="chatInput" autocomplete="off" data-i18n-placeholder="placeholder">
+        <button type="submit" data-i18n="send"></button>
+      </form>
+    </section>
+
+    <!-- Eligibility screener -->
+    <section id="check" class="panel">
+      <form id="screener">
+        <label><span data-i18n="qSize"></span>
+          <select name="size"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select>
+        </label>
+        <label><span data-i18n="qIncome"></span>
+          <input name="income" type="number" min="0" step="1" value="2500" inputmode="numeric">
+        </label>
+        <fieldset>
+          <legend data-i18n="qBenefits"></legend>
+          <label class="check"><input type="checkbox" name="snap"> SNAP</label>
+          <label class="check"><input type="checkbox" name="medicaid"> Medicaid / CHIP</label>
+          <label class="check"><input type="checkbox" name="ssi"> SSI</label>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="qSituation"></legend>
+          <label class="check"><input type="checkbox" name="uninsured"> <span data-i18n="sUninsured"></span></label>
+          <label class="check"><input type="checkbox" name="baby"> <span data-i18n="sBaby"></span></label>
+          <label class="check"><input type="checkbox" name="kids"> <span data-i18n="sKids"></span></label>
+          <label class="check"><input type="checkbox" name="notice"> <span data-i18n="sNotice"></span></label>
+        </fieldset>
+        <button type="submit" class="primary" data-i18n="seeResults"></button>
+      </form>
+      <div id="results"></div>
+    </section>
+
+    <!-- Freshness monitor -->
+    <section id="updates" class="panel">
+      <p data-i18n="updatesIntro"></p>
+      <ul class="changes" id="knownChanges"></ul>
+      <button id="runCheck" class="primary" data-i18n="runCheck"></button>
+      <div id="freshness"></div>
+    </section>
+
+    <footer>
+      <span data-i18n="footer"></span>
+      <span id="mode"></span>
+    </footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
