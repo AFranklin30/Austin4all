@@ -117,6 +117,20 @@ export const ISSUES = {
       es: ['Mantenga a las personas lejos del área dañada. Ponga un letrero o cinta si puede.', 'Tome fotos con fecha y avise por escrito al dueño, administrador o HOA. Guarde una copia.', 'Si puede caerse o lastimar a alguien ahora, llame al 911. Si no, repórtelo a la oficina de código de su ciudad.'],
     },
   },
+  repairs: {
+    needs: ['housing', 'legal'], urgency: 'yellow', contacts: ['@tenant-help', '@city-services', '@legal-aid'],
+    keywords: [
+      "won't fix", 'wont fix', 'will not fix', 'not fixing', 'refuses to fix', "hasn't fixed", 'has not fixed', "won't repair", "won't do anything",
+      'no heat', 'heater', 'heating', 'no ac', ' ac ', 'a/c', 'air conditioner', 'air conditioning', 'no hot water', 'hot water',
+      'leaking', 'leaky', 'ceiling leak', 'roaches', 'cockroaches', 'bed bugs', 'bedbugs', 'pests', 'rats', 'mice', 'maintenance request',
+      'no arregla', 'no quiere arreglar', 'no ha arreglado', 'calefacción', 'aire acondicionado', 'sin aire', 'agua caliente', 'gotera', 'cucarachas', 'chinches', 'plaga', 'ratas',
+      'không sửa', 'máy lạnh', 'máy sưởi', 'nước nóng', 'gián', '不修', '暖气', '空调', '热水', '蟑螂', 'لا يصلح', 'تكييف', 'تدفئة', 'ماء ساخن', 'صراصير',
+    ],
+    steps: {
+      en: ['Ask your landlord or manager for the repair in writing. A text or email is fine. Keep a copy and take photos with the date.', 'Keep paying rent while you get help. In Texas, holding back rent can get you evicted.', 'If there is no heat or AC in very hot or cold weather, call 2-1-1 for a cooling or warming center. You can also report unsafe conditions to your city\'s code office.', 'Call free tenant help to learn your rights and what to do next.'],
+      es: ['Pida la reparación a su dueño o administrador por escrito. Un mensaje de texto o correo está bien. Guarde una copia y tome fotos con la fecha.', 'Siga pagando la renta mientras busca ayuda. En Texas, dejar de pagar la renta puede causar un desalojo.', 'Si no hay calefacción o aire acondicionado con mucho calor o frío, llame al 2-1-1 para un centro de enfriamiento o calefacción. También puede reportar condiciones inseguras a la oficina de código de su ciudad.', 'Llame a la ayuda gratis para inquilinos para conocer sus derechos y qué hacer.'],
+    },
+  },
   pothole: {
     needs: ['services'], urgency: 'green', contacts: ['@city-services'],
     keywords: ['pothole', 'street damage', 'road damage', 'broken streetlight', 'trash', 'bache', 'hoyo en la calle', 'basura', 'ổ gà', 'đường hư', 'rác', '坑洞', '路面损坏', '垃圾', 'حفرة', 'الشارع متضرر', 'قمامة'],
@@ -172,6 +186,20 @@ export const ISSUES = {
   },
 };
 
+export const MAX_RELATED = 3;
+
+// Fixed search phrases per issue. Tavily gets these plus the city, never the
+// resident's own words.
+export const QUERIES = {
+  gas_leak: 'gas leak what to do emergency', crisis: 'mental health crisis line', flood_danger: 'flood safety turn around dont drown',
+  downed_line: 'report downed power line', eviction: 'eviction help tenant rights legal aid', homeless_risk: 'emergency shelter families rent assistance',
+  shutoff: 'utility shutoff help bill assistance', prescription: 'uninsured prescription help low cost clinic', creek_pollution: 'report creek pollution dead fish',
+  storm_drain: 'report blocked storm drain', unsafe_structure: 'report unsafe building code compliance', repairs: 'tenant repair help landlord will not fix code complaint',
+  pothole: 'report pothole city', power_outage: 'report power outage', water_problem: 'report water main break sewer', food: 'free food pantry SNAP help',
+  bills: 'utility bill assistance discount', health_general: 'low cost clinic uninsured', legal_general: 'free legal aid low income',
+  work: 'free job help English classes adults', transit: 'reduced bus fare low income', general: 'help for low income residents',
+};
+
 const higher = (a, b) => (URGENCY_ORDER.indexOf(a) >= URGENCY_ORDER.indexOf(b) ? a : b);
 
 // Score every issue by matched keyword length. Returns the best issue plus any
@@ -186,20 +214,24 @@ export function classifyByRules(text) {
   // Any red match wins outright: safety first.
   const red = scored.find((x) => ISSUES[x.id].urgency === 'red');
   const primary = red?.id || scored[0]?.id || 'general';
-  const related = scored.map((x) => x.id).filter((id) => id !== primary).slice(0, 2);
+  const related = scored.map((x) => x.id).filter((id) => id !== primary).slice(0, MAX_RELATED);
   const needs = [...new Set([primary, ...related].flatMap((id) => ISSUES[id].needs))];
   const urgency = [primary, ...related].map((id) => ISSUES[id].urgency).reduce(higher, 'green');
   return { issue: primary, related, needs, urgency };
 }
 
-// Merge an AI classification with the rules. The rules can only raise urgency.
+// Merge an AI classification with the rules. The rules can only raise urgency,
+// and every issue the rules found is kept (AI can add issues, never remove them).
 export function mergeClassification(rules, ai) {
   if (!ai || !ISSUES[ai.issue]) return rules;
   const issue = ISSUES[rules.issue].urgency === 'red' ? rules.issue : ai.issue;
-  const needs = [...new Set([...(ai.needs || []).filter((n) => NEEDS.includes(n)), ...ISSUES[issue].needs])];
+  const ruleIds = [rules.issue, ...(rules.related || [])].filter((id) => id !== 'general');
+  const aiAlso = (ai.also || []).filter((id) => ISSUES[id] && id !== 'general');
+  const related = [...new Set([...ruleIds, ...aiAlso, ai.issue])].filter((id) => id !== issue).slice(0, MAX_RELATED);
+  const all = [issue, ...related];
+  const needs = [...new Set([...(ai.needs || []).filter((n) => NEEDS.includes(n)), ...all.flatMap((id) => ISSUES[id].needs)])];
   const aiUrg = URGENCY_ORDER.includes(ai.urgency) ? ai.urgency : 'green';
-  const urgency = [rules.urgency, aiUrg, ISSUES[issue].urgency].reduce(higher, 'green');
-  const related = [...new Set([...(rules.related || []), rules.issue].filter((id) => id !== issue))].slice(0, 2);
+  const urgency = [rules.urgency, aiUrg, ...all.map((id) => ISSUES[id].urgency)].reduce(higher, 'green');
   return { issue, related, needs, urgency };
 }
 

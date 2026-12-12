@@ -84,17 +84,22 @@ document.querySelectorAll('.tabs button').forEach((b) => b.onclick = () => {
 
 // ---------- Cards ----------
 function contactCard(c, badge, withDraft = false) {
-  const card = el('div', 'card' + (badge === 'likely' ? ' likely' : ''));
+  const isLive = c.origin === 'live';
+  const card = el('div', 'card' + (badge === 'likely' ? ' likely' : '') + (isLive ? ' live' : ''));
   const top = el('div', 'badges');
-  if (badge) top.append(el('span', 'badge' + (badge === 'maybe' ? ' maybe' : ''), t(badge)));
+  if (badge) top.append(el('span', 'badge' + (badge === 'maybe' || badge === 'liveBadge' ? ' maybe' : ''), t(badge)));
   if (c.provider) top.append(el('span', 'badge provider', t('providers')[c.provider] || c.provider));
   if (c.status === 'verify') top.append(el('span', 'badge maybe', t('verify')));
   card.append(top, el('h3', null, c.name), textWithNumbers('p', c.why));
   const dl = el('dl');
-  const row = (k, v) => { if (v) dl.append(el('dt', null, t(k)), textWithNumbers('dd', v)); };
+  const row = (k, v) => {
+    if (v) dl.append(el('dt', null, t(k)), textWithNumbers('dd', v));
+    else if (isLive && c.extracted) dl.append(el('dt', null, t(k)), el('dd', 'muted', t('checkLink')));
+  };
   if (c.coverage !== 'all') row('coverage', c.coverage);
   row('qualifies', c.qualifies); row('bring', c.bring);
-  card.append(dl, textWithNumbers('p', c.how, 'how'));
+  card.append(dl);
+  if (c.how) card.append(textWithNumbers('p', c.how, 'how'));
   const actions = el('div', 'actions');
   if (c.phone) { const a = el('a', null, `📞 ${t('call')} `); const n = document.createElement('bdi'); n.dir = 'ltr'; n.textContent = c.phone; a.append(n); a.href = 'tel:' + c.phone.replace(/[^0-9]/g, ''); actions.append(a); }
   if (c.url) { const a = el('a', null, `🌐 ${t('website')}`); a.href = c.url; a.target = '_blank'; a.rel = 'noopener'; actions.append(a); }
@@ -160,9 +165,29 @@ async function submitReport() {
       });
       parts.push(s);
     }
+    const liveBox = el('div', 'live-section');
+    parts.push(liveBox);
     out.replaceChildren(...parts);
     out.firstChild.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    loadLive(liveBox, [r.classification.issue, ...(r.classification.related || [])]);
   } catch (e) { console.error(e); out.replaceChildren(el('p', 'urgency red', t('error'))); }
+}
+
+// Live programs load after the checked answer, so people never wait for them.
+// Only issue types and the area are sent, never what the person typed.
+let liveRun = 0;
+async function loadLive(box, issueIds) {
+  const run = ++liveRun;
+  box.replaceChildren(el('h3', 'section', t('liveTitle')), el('p', 'muted', t('liveLoading')));
+  try {
+    const r = await post('/api/live', { issueIds, lang, area });
+    if (run !== liveRun) return; // a newer report replaced this one
+    if (!r.cards?.length) return box.replaceChildren(el('h3', 'section', t('liveTitle')), el('p', 'muted', t('liveNone')));
+    box.replaceChildren(el('h3', 'section', t('liveTitle')), el('p', 'live-note', t('liveNote')), ...r.cards.map((c) => contactCard(c, 'liveBadge')));
+  } catch (e) {
+    console.error(e);
+    if (run === liveRun) box.replaceChildren();
+  }
 }
 
 // Draft a message the resident reviews and sends themselves. The app never sends it.
