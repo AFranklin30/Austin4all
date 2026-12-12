@@ -1,0 +1,32 @@
+{
+  "note": "All names and places are made up and marked (demo). No real addresses, emails or phone numbers.",
+  "scenarios": [
+    { "id": "creek", "city": "Round Rock", "issue": "creek_pollution",
+      "title": { "en": "Oily sheen and dead fish in a creek", "es": "Mancha de aceite y peces muertos en un arroyo" },
+      "text": { "en": "There is an oily rainbow sheen on Willow Bend Creek (demo) behind our apartments, and I saw several dead fish this morning.", "es": "Hay una mancha de aceite como arcoíris en el arroyo Willow Bend (demo) detrás de nuestros apartamentos, y esta mañana vi varios peces muertos." } },
+    { "id": "drain", "city": "Kyle", "issue": "storm_drain",
+      "title": { "en": "Blocked storm drain after heavy rain", "es": "Drenaje tapado después de lluvia fuerte" },
+      "text": { "en": "After the heavy rain the storm drain on Maple Hollow Lane (demo) is blocked with branches and water is covering the street.", "es": "Después de la lluvia fuerte, el drenaje de la calle Maple Hollow (demo) está tapado con ramas y el agua cubre la calle." } },
+    { "id": "stairs", "city": "Austin", "issue": "unsafe_structure",
+      "title": { "en": "Cracked condo entrance stairs", "es": "Escaleras de entrada del condominio agrietadas" },
+      "text": { "en": "The concrete entrance stairs at Oak Terrace Condos (demo) are cracked and one step moves when you walk on it. The HOA has not fixed it.", "es": "Las escaleras de concreto de la entrada de Oak Terrace Condos (demo) están agrietadas y un escalón se mueve al pisarlo. La HOA no lo ha arreglado." } },
+    { "id": "pothole", "city": "Cedar Park", "issue": "pothole",
+      "title": { "en": "Pothole on a neighborhood street", "es": "Bache en una calle del vecindario" },
+      "text": { "en": "There is a big pothole on Cedar Ridge Drive (demo) near the school and cars are swerving around it.", "es": "Hay un bache grande en Cedar Ridge Drive (demo) cerca de la escuela y los carros se desvían para evitarlo." } },
+    { "id": "gas", "city": "San Marcos", "issue": "gas_leak",
+      "title": { "en": "Gas smell in the kitchen", "es": "Olor a gas en la cocina" },
+      "text": { "en": "I smell gas in my kitchen at Riverbend Apartments (demo) and it is getting stronger.", "es": "Huele a gas en mi cocina en Riverbend Apartments (demo) y el olor es cada vez más fuerte." } },
+    { "id": "eviction", "city": "Pflugerville", "issue": "eviction",
+      "title": { "en": "Eviction notice on the door", "es": "Aviso de desalojo en la puerta" },
+      "text": { "en": "I found an eviction notice taped to my door at Sunfield Commons (demo) this morning. I am one month behind on rent.", "es": "Esta mañana encontré un aviso de desalojo pegado en mi puerta en Sunfield Commons (demo). Debo un mes de renta." } },
+    { "id": "rx", "city": "Georgetown", "issue": "prescription",
+      "title": { "en": "No insurance, running out of a prescription", "es": "Sin seguro y se acaba una receta" },
+      "text": { "en": "I don't have insurance and I only have 3 days left of my blood pressure medicine.", "es": "No tengo seguro y solo me quedan 3 días de mi medicina para la presión." } },
+    { "id": "shutoff", "city": "Austin", "issue": "shutoff",
+      "title": { "en": "Power shutoff notice, can't pay the bill", "es": "Aviso de corte de luz y no puedo pagar" },
+      "text": { "en": "I got a notice that my power will be shut off on Friday and I can't pay the bill.", "es": "Recibí un aviso de que me van a cortar la luz el viernes y no puedo pagar la factura." } },
+    { "id": "housing", "city": "Round Rock", "issue": "homeless_risk",
+      "title": { "en": "Single mom about to lose housing", "es": "Mamá soltera a punto de perder su vivienda" },
+      "text": { "en": "I am a single mom with special needs children. I can't pay rent and we may be homeless soon. I need a place to stay near Austin.", "es": "Soy mamá soltera con hijos con necesidades especiales. No puedo pagar la renta y pronto podríamos quedarnos sin hogar. Necesito un lugar para quedarnos cerca de Austin." } }
+  ]
+}

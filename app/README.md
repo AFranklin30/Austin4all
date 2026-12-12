@@ -1,52 +1,85 @@
 # Austin4all
 
-A phone-first web app that helps low-income Austin residents with limited English find free help in their own language. It covers the City of Austin, Travis County, the State of Texas, federal programs and nonprofits, and every card shows who runs the program. It launches in English, Spanish, Vietnamese, Simplified Chinese and Arabic (with right-to-left layout).
+Community help for **Central Texas**, built on **Claude** and **Tavily**. A resident describes a problem in plain words, in any language. The app tells them:
+
+- how urgent it is
+- what to do first
+- which office to contact and why
+- how to follow up, with a draft message they review and send themselves
+
+**Service area:** Travis, Williamson, Hays, Bastrop and Caldwell counties. Cities: Austin, Round Rock, Georgetown, Cedar Park, Leander, Pflugerville, Hutto, Taylor, Manor, Kyle, Buda, San Marcos, Bastrop and Lockhart. Anyone outside the area gets a short message in English and Spanish (call 911 in an emergency), and nothing is processed or saved.
+
+Guía en español: [README.es.md](README.es.md)
 
 ## Run it
 
-Needs Node 18 or newer. There are no packages to install.
+Needs Node 18 or newer. There is nothing to install.
 
 ```bash
 cd app
-node server.js
+node server.js        # http://localhost:3000
+node --test           # unit tests
 ```
 
-Open http://localhost:3000.
+| Setting | What it does |
+|---|---|
+| `ANTHROPIC_API_KEY` | Turns on Claude. Without it, the app runs on the verified directory and rule-based triage. |
+| `CLAUDE_FAST_MODEL` | Model that classifies the problem. Default `claude-haiku-5-5`. |
+| `CLAUDE_STRONG_MODEL` | Model that writes explanations and message drafts. Default `claude-sonnet-5-5`. |
+| `CLAUDE_MAX_OUTPUT_TOKENS`, `CLAUDE_MAX_INPUT_CHARS` | Limits per request (defaults 700 and 1500) |
+| `CLAUDE_DAILY_TOKEN_LIMIT`, `CLAUDE_MONTHLY_TOKEN_LIMIT` | Spending limits (defaults 200,000 and 3,000,000 tokens). Usage is tracked in `data/usage.json`. |
+| `TAVILY_API_KEY` | Tavily API key. Without it, the app uses your signed-in `tvly` CLI. |
 
-- **Tavily:** uses `TAVILY_API_KEY` if set, otherwise your signed-in `tvly` CLI.
-- **AI translation (optional):** set `ANTHROPIC_API_KEY` to turn on full AI mode. Users can then type in *any* language and get a written answer in that language, grounded in Tavily results. `CLAUDE_MODEL` overrides the model. Without a key, the app still works using pre-translated program cards and keyword matching in the 5 launch languages.
+Model names were checked on the Claude models overview (platform.claude.com/docs/en/models/overview) on December 12, 2026.
 
-## Features
+## How a report flows
 
-| Tab | What it does | Where Tavily fits |
-|---|---|---|
-| **Ask** | Chat in your language about bills, food, health, housing, buses, immigration or legal help, English classes, jobs, or phone and internet. Returns program cards, live links, and the exact words to say on the phone to get a free interpreter. | `search` on ~25 trusted domains (City, County, State, federal, vetted nonprofits). If fewer than 3 results come back, it tops up from the open web and labels those as community sources to double-check. |
-| **What can I get?** | 4-question eligibility screener using the FY2026 poverty-level table. Ranks programs as "likely", "worth checking" or "may already have". | Program facts were gathered with Tavily search and extract |
-| **Updates** | Lists recent program changes and re-checks every program's official page for changes. | `extract` each source page, hash it, compare with the last snapshot (`data/snapshots.json`) |
+1. **Area check.** The resident picks a city or county. The app never stores an address.
+2. **Triage.** Rules in `lib/triage.js` find the issue, the need categories and the urgency (red, orange, yellow, green). If Claude is on, the fast model also classifies the report, using **redacted** text: phones, emails and street addresses are removed first. Claude can raise urgency but never lower it below what the safety rules found.
+3. **First steps** come from `lib/triage.js`, not from AI. Safety steps (gas, flooding, crisis, downed lines) are in all 5 languages.
+4. **Contacts** come only from the verified registry `data/registry.json`, filtered to the resident's county or city. Each card shows who to contact, why, coverage, who qualifies, what to have ready, the official link, the source and the date it was checked.
+5. **Tavily** searches about 40 trusted official and nonprofit sites for live sources. If those return fewer than 3 results, it searches the open web and labels those links "community source, double-check."
+6. **Explanation (Claude, optional).** The strong model rewrites the steps in plain language in the resident's language. If its answer contains any phone number not in the registry, the answer is thrown away.
+7. **Draft message.** Claude, or a template when AI is off, drafts a message to the office with placeholders like `[your name]`. The resident edits and sends it; the app never sends anything.
 
-## How a question flows
+**Fallback:** if Claude is off, fails, returns invalid output or hits a spending limit, the app still answers from the directory. The emergency bar (911, 988, 2-1-1) is always shown.
 
-1. Resident types "Hóa đơn điện của tôi quá cao" ("my electric bill is too high").
-2. The server finds the topic (AI mode: Claude detects the language and writes an English search query).
-3. Tavily searches trusted City, County, State, federal and nonprofit sites, and the open web if those come up short.
-4. The reply shows the pre-translated program card, plus a Claude-written answer in AI mode, the live sources, and "Vietnamese, interpreter please" to say on the phone.
+## Need categories
+
+Housing · Money and basics · Health · Mental health and crisis · Legal help · Utilities and city services · Environment and safety · Jobs and English. A report can fall into more than one.
+
+## Demo scenarios
+
+Under **Get help → Try a demo**. All names and places are made up and marked "(demo)".
+
+1. Oily sheen and dead fish in a creek (Round Rock)
+2. Blocked storm drain after heavy rain (Kyle)
+3. Cracked condo entrance stairs (Austin)
+4. Pothole on a neighborhood street (Cedar Park)
+5. Gas smell in the kitchen: red (San Marcos)
+6. Eviction notice on the door (Pflugerville)
+7. No insurance, running out of a prescription (Georgetown)
+8. Power shutoff notice, can't pay the bill (Austin)
+9. Single mom about to lose housing (Round Rock)
 
 ## Files
 
-- `server.js`: HTTP server, Tavily (API or CLI), optional Claude calls, freshness monitor
-- `data/programs.json`: 16 programs in 5 languages, each with a `provider` (city, county, state, federal, nonprofit, regional) and a source URL
-- `TRUSTED_DOMAINS` in `server.js`: the list of sites Tavily searches first. Add a site there to trust it.
-- `public/`: the phone-style UI (`index.html`, `app.js`, `styles.css`)
+- `server.js`: HTTP server and routes
+- `lib/area.js`: service area check
+- `lib/triage.js`: issues, urgency, first steps, contact rules
+- `lib/claude.js`: Claude calls, spending limits, output checks
+- `lib/redact.js`: removes contact details before AI calls
+- `lib/tavily.js`: Tavily search and extract, trusted domain list
+- `lib/handlers.js`: report, draft, directory and freshness logic
+- `data/registry.json`: the verified directory (40 entries) and the list of open TODOs
+- `data/scenarios.json`: demo scenarios
+- `public/`: the phone-style interface (`i18n.js` holds all interface text)
+- `test/app.test.js`: unit tests for the area check, triage, scenarios, directory, redaction, spending limits and the API fallback
 
-## Demo script (1 minute)
+## Languages
 
-1. Switch to Tiếng Việt and tap "Hóa đơn điện của tôi quá cao". Point out the live official sources and the interpreter line.
-2. Switch to العربية and open "What can I get?". Use household size 3, $3,000 income, uninsured, pregnant. Show the programs in Arabic, each labeled City, County, State or Nonprofit.
-3. Open Updates and tap the check button. Tavily re-reads 16 program pages. Point out the rent assistance closure and the January 2027 fare change it tracks.
+The interface is in English, Spanish, Vietnamese, Simplified Chinese and Arabic (right to left). Spanish, Vietnamese, Chinese and Arabic are among the most spoken languages in Austin homes in Census data. Directory details are in English and Spanish; other languages fall back to English unless Claude is on. **Every non-English text was machine-written and needs review by a native speaker.** The app shows that note on screen.
 
-## Caveats
+## Still to verify by a person
 
-- Translations were written by AI and have not been checked by native speakers yet. Get them reviewed before real use.
-- The screener estimates eligibility only. The SNAP and WIC rules are simplified to "worth checking".
-- No personal data is stored. Chats are not saved.
-- Program facts were last verified December 12, 2026. See `../austin-resources-and-use-cases.md` for sources.
+See `todo` in `data/registry.json` and the entries marked `"status": "verify"`. Every phone number, source and translation should be checked by a person before real use.

@@ -11,7 +11,7 @@
     <header>
       <div class="brand">
         <strong>Austin4all</strong>
-        <span id="tagline" data-i18n="tagline"></span>
+        <span data-i18n="tagline"></span>
       </div>
       <label class="lang">
         <span class="sr-only">Language</span>
@@ -25,31 +25,44 @@
       </label>
     </header>
 
-    <nav class="tabs" role="tablist">
-      <button role="tab" data-tab="chat" class="active" data-i18n="tabChat"></button>
+    <a class="emergency" href="tel:911" data-i18n="emergencyBar"></a>
+    <div class="areabar"><span id="areaLabel"></span> <button id="changeArea" type="button" data-i18n="change"></button></div>
+    <p class="review" id="reviewNote"></p>
+
+    <!-- Area picker -->
+    <section id="where" class="panel">
+      <h2 data-i18n="whereTitle"></h2>
+      <p class="muted" data-i18n="whereNote"></p>
+      <form id="areaForm">
+        <label><span data-i18n="cityLabel"></span><select name="city" id="citySelect"></select></label>
+        <label><span data-i18n="countyLabel"></span><select name="county" id="countySelect"></select></label>
+        <button class="primary" type="submit" data-i18n="save"></button>
+      </form>
+      <div id="outside"></div>
+    </section>
+
+    <nav class="tabs" role="tablist" id="tabs">
+      <button role="tab" data-tab="report" class="active" data-i18n="tabReport"></button>
       <button role="tab" data-tab="check" data-i18n="tabCheck"></button>
+      <button role="tab" data-tab="directory" data-i18n="tabDirectory"></button>
       <button role="tab" data-tab="updates" data-i18n="tabUpdates"></button>
     </nav>
 
-    <!-- Chat -->
-    <section id="chat" class="panel active">
-      <div id="messages" aria-live="polite"></div>
-      <div class="chips" id="chips"></div>
-      <form id="chatForm">
-        <input id="chatInput" autocomplete="off" data-i18n-placeholder="placeholder">
-        <button type="submit" data-i18n="send"></button>
+    <section id="report" class="panel">
+      <form id="reportForm">
+        <textarea id="reportText" rows="3" data-i18n-placeholder="placeholder"></textarea>
+        <button class="primary" type="submit" data-i18n="send"></button>
       </form>
+      <div><span class="muted" data-i18n="demos"></span><div class="chips" id="demos"></div></div>
+      <div id="result"></div>
     </section>
 
-    <!-- Eligibility screener -->
     <section id="check" class="panel">
       <form id="screener">
         <label><span data-i18n="qSize"></span>
           <select name="size"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select>
         </label>
-        <label><span data-i18n="qIncome"></span>
-          <input name="income" type="number" min="0" step="1" value="2500" inputmode="numeric">
-        </label>
+        <label><span data-i18n="qIncome"></span><input name="income" type="number" min="0" step="1" value="2500" inputmode="numeric"></label>
         <fieldset>
           <legend data-i18n="qBenefits"></legend>
           <label class="check"><input type="checkbox" name="snap"> SNAP</label>
@@ -68,7 +81,11 @@
       <div id="results"></div>
     </section>
 
-    <!-- Freshness monitor -->
+    <section id="directory" class="panel">
+      <p class="muted" data-i18n="directoryIntro"></p>
+      <div id="dirList"></div>
+    </section>
+
     <section id="updates" class="panel">
       <p data-i18n="updatesIntro"></p>
       <ul class="changes" id="knownChanges"></ul>

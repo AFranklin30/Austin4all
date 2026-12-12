@@ -1,0 +1,1834 @@
+{
+ "lastChecked": "2026-12-12",
+ "serviceArea": {
+  "counties": [
+   "Travis",
+   "Williamson",
+   "Hays",
+   "Bastrop",
+   "Caldwell"
+  ],
+  "cities": {
+   "Austin": "Travis",
+   "Round Rock": "Williamson",
+   "Georgetown": "Williamson",
+   "Cedar Park": "Williamson",
+   "Leander": "Williamson",
+   "Pflugerville": "Travis",
+   "Hutto": "Williamson",
+   "Taylor": "Williamson",
+   "Manor": "Travis",
+   "Kyle": "Hays",
+   "Buda": "Hays",
+   "San Marcos": "Hays",
+   "Bastrop": "Bastrop",
+   "Lockhart": "Caldwell"
+  }
+ },
+ "todo": [
+  "Caldwell County indigent health care: no phone number on the official county page.",
+  "Volunteer Legal Services of Central Texas (512-476-5550): only found on directory sites, not added.",
+  "City service lines for Leander, Pflugerville, Hutto, Taylor, Manor, Kyle, Buda, Bastrop and Lockhart: not researched yet; app falls back to 2-1-1.",
+  "County health and human services offices for Williamson, Bastrop and Caldwell (rent and utility help): not verified yet.",
+  "Round Rock streets and drainage line: only utility billing and police non-emergency lines verified.",
+  "ECHO Coordinated Entry: no public phone number found.",
+  "Austin Tenants Council coverage outside Austin and Travis County.",
+  "Bluebonnet Trails coverage of Bastrop and Caldwell counties (from the project brief, not confirmed on bbtrails.org).",
+  "Central Texas Food Bank coverage of all five counties.",
+  "Texas Gas Service is not the gas company everywhere in the area."
+ ],
+ "entries": [
+  {
+   "id": "911",
+   "needs": [
+    "crisis",
+    "environment",
+    "services"
+   ],
+   "roles": [
+    "emergency"
+   ],
+   "provider": "emergency",
+   "phone": "911",
+   "url": "",
+   "source": "",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "all": true
+   },
+   "name": {
+    "en": "Emergency: 911",
+    "es": "Emergencia: 911",
+    "vi": "Cấp cứu: 911",
+    "zh": "紧急情况：911",
+    "ar": "الطوارئ: 911"
+   },
+   "why": {
+    "en": "Danger to life, fire, a gas leak, rising water, or someone badly hurt.",
+    "es": "Peligro para la vida, incendio, fuga de gas, agua subiendo o alguien gravemente herido.",
+    "vi": "Nguy hiểm đến tính mạng, cháy, rò rỉ ga, nước dâng hoặc có người bị thương nặng.",
+    "zh": "生命危险、火灾、煤气泄漏、水位上涨或有人重伤。",
+    "ar": "خطر على الحياة، حريق، تسرب غاز، ارتفاع المياه، أو إصابة شخص بجروح خطيرة."
+   },
+   "how": {
+    "en": "Call 911 and say your language in English, for example \"Spanish.\" An interpreter will join.",
+    "es": "Llame al 911 y diga \"Spanish\". Le conectarán con un intérprete.",
+    "vi": "Gọi 911 và nói \"Vietnamese\" để có thông dịch viên.",
+    "zh": "拨打 911，用英语说 \"Mandarin\" 即可接通翻译。",
+    "ar": "اتصل بالرقم 911 وقل \"Arabic\" ليتم توصيلك بمترجم."
+   }
+  },
+  {
+   "id": "988",
+   "needs": [
+    "crisis"
+   ],
+   "roles": [
+    "crisis"
+   ],
+   "provider": "federal",
+   "phone": "988",
+   "url": "https://988lifeline.org",
+   "source": "https://bbtrails.org/crisis-services",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "all": true
+   },
+   "name": {
+    "en": "988 Suicide & Crisis Lifeline",
+    "es": "Línea 988 de Prevención del Suicidio y Crisis",
+    "vi": "Đường dây Khủng hoảng 988",
+    "zh": "988 自杀与危机热线",
+    "ar": "خط 988 للأزمات ومنع الانتحار"
+   },
+   "why": {
+    "en": "Free, private help 24/7 if you or someone you love is in emotional crisis or thinking about suicide.",
+    "es": "Ayuda gratis y privada 24/7 si usted o un ser querido está en crisis o piensa en el suicidio.",
+    "vi": "Giúp đỡ miễn phí, kín đáo 24/7 nếu quý vị hoặc người thân đang khủng hoảng hoặc nghĩ đến tự tử.",
+    "zh": "如果您或亲人正处于情绪危机或有自杀念头，可 24 小时免费、保密求助。",
+    "ar": "مساعدة مجانية وسرية على مدار الساعة إذا كنت أنت أو أحد أحبائك في أزمة نفسية أو تفكر في الانتحار."
+   },
+   "how": {
+    "en": "Call or text 988. For Spanish, press 2.",
+    "es": "Llame o envíe un mensaje al 988. Para español, marque 2.",
+    "vi": "Gọi hoặc nhắn tin 988.",
+    "zh": "拨打或发短信到 988。",
+    "ar": "اتصل أو أرسل رسالة إلى 988."
+   }
+  },
+  {
+   "id": "211",
+   "phone": "2-1-1",
+   "url": "https://unitedwayaustin.org/navigation-center",
+   "source": "https://www.findhelp.org/central-texas-food-bank--austin-tx--snap-benefits-application-assistance/64073",
+   "checked": "2026-12-12",
+   "provider": "nonprofit",
+   "status": "open",
+   "name": {
+    "en": "Talk to a person: 2-1-1 and 3-1-1",
+    "es": "Hable con una persona: 2-1-1 y 3-1-1",
+    "vi": "Nói chuyện với người thật: 2-1-1 và 3-1-1",
+    "zh": "找真人帮忙：2-1-1 和 3-1-1",
+    "ar": "تحدّث مع شخص: 2-1-1 و3-1-1"
+   },
+   "why": {
+    "en": "2-1-1 is free, open 24/7 and connects you to food, housing, health and more in 200+ languages. 3-1-1 handles City services and has interpreters too.",
+    "es": "El 2-1-1 es gratis, abierto 24/7 y le conecta con comida, vivienda, salud y más. El 3-1-1 atiende servicios de la Ciudad y tiene personal que habla español.",
+    "vi": "2-1-1 miễn phí, mở 24/7 và giúp quý vị tìm thực phẩm, nhà ở, y tế và nhiều hơn nữa, bằng hơn 200 ngôn ngữ. 3-1-1 lo các dịch vụ của Thành phố và cũng có thông dịch viên.",
+    "zh": "2-1-1 免费、全天 24 小时开放，可用 200 多种语言帮您找食品、住房、医疗等资源。3-1-1 处理市政服务，也提供翻译。",
+    "ar": "خط 2-1-1 مجاني ومتاح على مدار الساعة ويربطك بالطعام والسكن والصحة وغيرها بأكثر من 200 لغة. خط 3-1-1 لخدمات المدينة ويوفر مترجمين أيضًا."
+   },
+   "how": {
+    "en": "Call and say the name of your language in English, for example \"Spanish\" or \"Vietnamese\". From a phone that cannot dial 2-1-1, call 877-541-7905.",
+    "es": "Llame y diga \"Spanish\" o \"Español\". Si su teléfono no marca 2-1-1, llame al 877-541-7905.",
+    "vi": "Gọi và nói \"Vietnamese\" để được nối với thông dịch viên.",
+    "zh": "拨打电话后用英语说 \"Mandarin\" 或 \"Cantonese\"，即可接通翻译员。",
+    "ar": "اتصل وقل \"Arabic\" بالإنجليزية لتوصيلك بمترجم."
+   },
+   "needs": [
+    "housing",
+    "basics",
+    "health",
+    "legal",
+    "crisis",
+    "services",
+    "environment"
+   ],
+   "roles": [
+    "any"
+   ],
+   "coverage": {
+    "all": true
+   }
+  },
+  {
+   "id": "integral-care",
+   "needs": [
+    "crisis",
+    "health"
+   ],
+   "roles": [
+    "crisis-local"
+   ],
+   "provider": "county",
+   "phone": "512-472-4357",
+   "url": "https://integralcare.org",
+   "source": "https://integralcare.org/en/home-3",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "counties": [
+     "Travis"
+    ]
+   },
+   "name": {
+    "en": "Integral Care: 24/7 mental health crisis line",
+    "es": "Integral Care: línea de crisis de salud mental 24/7",
+    "vi": "Integral Care: đường dây khủng hoảng sức khỏe tâm thần 24/7",
+    "zh": "Integral Care：24 小时心理健康危机热线",
+    "ar": "Integral Care: خط أزمات الصحة النفسية على مدار الساعة"
+   },
+   "why": {
+    "en": "The local mental health authority for Travis County. They can talk with you, send a crisis team and connect you to care.",
+    "es": "La autoridad local de salud mental del condado de Travis. Pueden hablar con usted, enviar un equipo de crisis y conectarle con atención."
+   },
+   "qualifies": {
+    "en": "Anyone in these counties. You do not need insurance.",
+    "es": "Cualquier persona en estos condados. No necesita seguro."
+   },
+   "how": {
+    "en": "Call 512-472-4357, any time.",
+    "es": "Llame al 512-472-4357, a cualquier hora.",
+    "vi": "Gọi 512-472-4357, bất cứ lúc nào.",
+    "zh": "随时拨打 512-472-4357。",
+    "ar": "اتصل بالرقم 512-472-4357 في أي وقت."
+   }
+  },
+  {
+   "id": "bluebonnet",
+   "needs": [
+    "crisis",
+    "health"
+   ],
+   "roles": [
+    "crisis-local"
+   ],
+   "provider": "county",
+   "phone": "800-841-1255",
+   "url": "https://bbtrails.org/crisis-services",
+   "source": "https://bbtrails.org/crisis-services",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "counties": [
+     "Williamson",
+     "Bastrop",
+     "Caldwell"
+    ]
+   },
+   "name": {
+    "en": "Bluebonnet Trails: 24/7 mental health crisis line",
+    "es": "Bluebonnet Trails: línea de crisis de salud mental 24/7",
+    "vi": "Bluebonnet Trails: đường dây khủng hoảng sức khỏe tâm thần 24/7",
+    "zh": "Bluebonnet Trails：24 小时心理健康危机热线",
+    "ar": "Bluebonnet Trails: خط أزمات الصحة النفسية على مدار الساعة"
+   },
+   "why": {
+    "en": "The local mental health authority for Williamson, Bastrop, Caldwell County. They can talk with you, send a crisis team and connect you to care.",
+    "es": "La autoridad local de salud mental del condado de Williamson, Bastrop, Caldwell. Pueden hablar con usted, enviar un equipo de crisis y conectarle con atención."
+   },
+   "qualifies": {
+    "en": "Anyone in these counties. You do not need insurance.",
+    "es": "Cualquier persona en estos condados. No necesita seguro."
+   },
+   "how": {
+    "en": "Call 800-841-1255, any time.",
+    "es": "Llame al 800-841-1255, a cualquier hora.",
+    "vi": "Gọi 800-841-1255, bất cứ lúc nào.",
+    "zh": "随时拨打 800-841-1255。",
+    "ar": "اتصل بالرقم 800-841-1255 في أي وقت."
+   }
+  },
+  {
+   "id": "hill-country",
+   "needs": [
+    "crisis",
+    "health"
+   ],
+   "roles": [
+    "crisis-local"
+   ],
+   "provider": "county",
+   "phone": "877-466-0660",
+   "url": "https://hillcountry.org",
+   "source": "https://www.hayscountytx.gov/behavioral-health",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "counties": [
+     "Hays"
+    ]
+   },
+   "name": {
+    "en": "Hill Country MHDD: 24/7 mental health crisis line",
+    "es": "Hill Country MHDD: línea de crisis de salud mental 24/7",
+    "vi": "Hill Country MHDD: đường dây khủng hoảng sức khỏe tâm thần 24/7",
+    "zh": "Hill Country MHDD：24 小时心理健康危机热线",
+    "ar": "Hill Country MHDD: خط أزمات الصحة النفسية على مدار الساعة"
+   },
+   "why": {
+    "en": "The local mental health authority for Hays County. They can talk with you, send a crisis team and connect you to care.",
+    "es": "La autoridad local de salud mental del condado de Hays. Pueden hablar con usted, enviar un equipo de crisis y conectarle con atención."
+   },
+   "qualifies": {
+    "en": "Anyone in these counties. You do not need insurance.",
+    "es": "Cualquier persona en estos condados. No necesita seguro."
+   },
+   "how": {
+    "en": "Call 877-466-0660, any time.",
+    "es": "Llame al 877-466-0660, a cualquier hora.",
+    "vi": "Gọi 877-466-0660, bất cứ lúc nào.",
+    "zh": "随时拨打 877-466-0660。",
+    "ar": "اتصل بالرقم 877-466-0660 في أي وقت."
+   }
+  },
+  {
+   "id": "map",
+   "phone": "512-978-8130",
+   "url": "https://www.apply4map.com",
+   "source": "https://www.apply4map.com",
+   "checked": "2026-12-12",
+   "provider": "county",
+   "status": "open",
+   "name": {
+    "en": "Low-cost health care (Central Health MAP)",
+    "es": "Atención médica de bajo costo (MAP de Central Health)",
+    "vi": "Chăm sóc sức khỏe chi phí thấp (MAP của Central Health)",
+    "zh": "低价医疗（Central Health MAP 计划）",
+    "ar": "رعاية صحية منخفضة التكلفة (برنامج MAP من Central Health)"
+   },
+   "why": {
+    "en": "Doctor visits, dental care and prescriptions for uninsured Travis County residents. It is not insurance. A library card or foreign passport can count as ID.",
+    "es": "Consultas médicas, dentista y medicinas para residentes del condado de Travis sin seguro. No es un seguro. La tarjeta de la biblioteca o un pasaporte extranjero pueden servir como identificación.",
+    "vi": "Khám bác sĩ, nha khoa và thuốc cho cư dân Quận Travis không có bảo hiểm. Đây không phải là bảo hiểm. Thẻ thư viện hoặc hộ chiếu nước ngoài có thể dùng làm giấy tờ tùy thân.",
+    "zh": "为没有保险的 Travis 县居民提供看医生、牙科和处方药服务。这不是保险。图书馆卡或外国护照可以作为身份证明。",
+    "ar": "زيارات الطبيب وطب الأسنان والأدوية لسكان مقاطعة Travis غير المؤمَّن عليهم. ليس تأمينًا صحيًا. يمكن استخدام بطاقة المكتبة أو جواز سفر أجنبي كإثبات هوية."
+   },
+   "how": {
+    "en": "Call 512-978-8130, option 1, and say your language. Mon–Fri, 8 a.m.–5 p.m.",
+    "es": "Llame al 512-978-8130, opción 1. Lunes a viernes, 8 a.m. a 5 p.m. También puede solicitar en línea en español.",
+    "vi": "Gọi 512-978-8130, bấm số 1, và nói ngôn ngữ của quý vị. Thứ Hai–Thứ Sáu, 8 giờ sáng–5 giờ chiều.",
+    "zh": "拨打 512-978-8130，按 1，说出您的语言。周一至周五，上午 8 点至下午 5 点。",
+    "ar": "اتصل بالرقم 512-978-8130، اضغط 1، واذكر لغتك. من الاثنين إلى الجمعة، 8 صباحًا حتى 5 مساءً."
+   },
+   "needs": [
+    "health"
+   ],
+   "roles": [
+    "health-coverage"
+   ],
+   "coverage": {
+    "counties": [
+     "Travis"
+    ]
+   },
+   "qualifies": {
+    "en": "Travis County residents with no insurance and income at or below 200% of the poverty level (for example $5,500/month for 4 people).",
+    "es": "Residentes del condado de Travis sin seguro e ingresos de hasta 200% del nivel de pobreza (por ejemplo $5,500 al mes para 4 personas)."
+   },
+   "bring": {
+    "en": "Proof you live in Travis County (lease, utility bill), photo ID (library card or foreign passport works), proof of income for the last 30 days.",
+    "es": "Prueba de que vive en el condado de Travis (contrato, factura), identificación con foto (sirve la tarjeta de la biblioteca o un pasaporte extranjero), prueba de ingresos de los últimos 30 días."
+   }
+  },
+  {
+   "id": "wilco-health",
+   "needs": [
+    "health"
+   ],
+   "roles": [
+    "health-coverage"
+   ],
+   "provider": "county",
+   "phone": "512-248-3252",
+   "url": "https://www.wcchd.org/healthy_people/health_resources.php",
+   "source": "https://www.wcchd.org/healthy_people/health_resources.php",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "counties": [
+     "Williamson"
+    ]
+   },
+   "name": {
+    "en": "Williamson County health care help for people without insurance",
+    "es": "Ayuda de salud del condado de Williamson para personas sin seguro"
+   },
+   "why": {
+    "en": "Williamson County runs a county indigent health care program for residents who cannot afford care and have no insurance.",
+    "es": "El condado de Williamson tiene un programa de salud para residentes de bajos ingresos sin seguro."
+   },
+   "qualifies": {
+    "en": "Low-income Williamson County residents with no insurance. Ask about the income limit.",
+    "es": "Residentes de bajos ingresos del condado de Williamson sin seguro. Pregunte por el límite de ingresos."
+   },
+   "bring": {
+    "en": "Photo ID, proof you live in the county, proof of income.",
+    "es": "Identificación con foto, prueba de domicilio en el condado, prueba de ingresos."
+   },
+   "how": {
+    "en": "Call 512-248-3252.",
+    "es": "Llame al 512-248-3252."
+   }
+  },
+  {
+   "id": "hays-health",
+   "needs": [
+    "health"
+   ],
+   "roles": [
+    "health-coverage"
+   ],
+   "provider": "county",
+   "phone": "512-393-5520",
+   "url": "https://www.hayscountytx.gov/377/Indigent-Services",
+   "source": "https://www.hayscountytx.gov/indigent-heath",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "counties": [
+     "Hays"
+    ]
+   },
+   "name": {
+    "en": "Hays County health care help for people without insurance",
+    "es": "Ayuda de salud del condado de Hays para personas sin seguro"
+   },
+   "why": {
+    "en": "Hays County runs a county indigent health care program for residents who cannot afford care and have no insurance.",
+    "es": "El condado de Hays tiene un programa de salud para residentes de bajos ingresos sin seguro."
+   },
+   "qualifies": {
+    "en": "Low-income Hays County residents with no insurance. Ask about the income limit.",
+    "es": "Residentes de bajos ingresos del condado de Hays sin seguro. Pregunte por el límite de ingresos."
+   },
+   "bring": {
+    "en": "Photo ID, proof you live in the county, proof of income.",
+    "es": "Identificación con foto, prueba de domicilio en el condado, prueba de ingresos."
+   },
+   "how": {
+    "en": "Call 512-393-5520.",
+    "es": "Llame al 512-393-5520."
+   }
+  },
+  {
+   "id": "bastrop-health",
+   "needs": [
+    "health"
+   ],
+   "roles": [
+    "health-coverage"
+   ],
+   "provider": "county",
+   "phone": "512-581-7170",
+   "url": "https://www.bastropcounty.gov/upload/page/0107/docs/2026/Bastrop%20County%20IHCP%20FY%2026-27%20Public%20Notice.pdf",
+   "source": "https://www.bastropcounty.gov/upload/page/0107/docs/2026/Bastrop%20County%20IHCP%20FY%2026-27%20Public%20Notice.pdf",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "counties": [
+     "Bastrop"
+    ]
+   },
+   "name": {
+    "en": "Bastrop County health care help for people without insurance",
+    "es": "Ayuda de salud del condado de Bastrop para personas sin seguro"
+   },
+   "why": {
+    "en": "Bastrop County runs a county indigent health care program for residents who cannot afford care and have no insurance.",
+    "es": "El condado de Bastrop tiene un programa de salud para residentes de bajos ingresos sin seguro."
+   },
+   "qualifies": {
+    "en": "Low-income Bastrop County residents with no insurance. Ask about the income limit.",
+    "es": "Residentes de bajos ingresos del condado de Bastrop sin seguro. Pregunte por el límite de ingresos."
+   },
+   "bring": {
+    "en": "Photo ID, proof you live in the county, proof of income.",
+    "es": "Identificación con foto, prueba de domicilio en el condado, prueba de ingresos."
+   },
+   "how": {
+    "en": "Call 512-581-7170.",
+    "es": "Llame al 512-581-7170."
+   }
+  },
+  {
+   "id": "caldwell-health",
+   "needs": [
+    "health"
+   ],
+   "roles": [
+    "health-coverage"
+   ],
+   "provider": "county",
+   "phone": "",
+   "url": "https://www.co.caldwell.tx.us/page/Indigent_care",
+   "source": "https://www.co.caldwell.tx.us/page/Indigent_care",
+   "checked": "2026-12-12",
+   "status": "verify",
+   "coverage": {
+    "counties": [
+     "Caldwell"
+    ]
+   },
+   "name": {
+    "en": "Caldwell County health care help for people without insurance",
+    "es": "Ayuda de salud del condado de Caldwell para personas sin seguro"
+   },
+   "why": {
+    "en": "Caldwell County runs a county indigent health care program for residents who cannot afford care and have no insurance.",
+    "es": "El condado de Caldwell tiene un programa de salud para residentes de bajos ingresos sin seguro."
+   },
+   "qualifies": {
+    "en": "Low-income Caldwell County residents with no insurance. Ask about the income limit.",
+    "es": "Residentes de bajos ingresos del condado de Caldwell sin seguro. Pregunte por el límite de ingresos."
+   },
+   "bring": {
+    "en": "Photo ID, proof you live in the county, proof of income.",
+    "es": "Identificación con foto, prueba de domicilio en el condado, prueba de ingresos."
+   },
+   "how": {
+    "en": "Visit the county page for how to apply.",
+    "es": "Visite la página del condado para saber cómo solicitar."
+   }
+  },
+  {
+   "id": "clinics",
+   "phone": "512-478-4939",
+   "url": "https://www.communitycaretx.org",
+   "source": "https://mountbonnell.com/austin-health/community-clinic",
+   "checked": "2026-12-12",
+   "provider": "nonprofit",
+   "status": "open",
+   "name": {
+    "en": "Low-cost clinics: CommUnityCare and People's Community Clinic",
+    "es": "Clínicas de bajo costo: CommUnityCare y People's Community Clinic",
+    "vi": "Phòng khám giá rẻ: CommUnityCare và People's Community Clinic",
+    "zh": "低价诊所：CommUnityCare 和 People's Community Clinic",
+    "ar": "عيادات منخفضة التكلفة: CommUnityCare وPeople's Community Clinic"
+   },
+   "why": {
+    "en": "Doctors who see you even without insurance. Prices go down with lower income. Say you are uninsured when you call.",
+    "es": "Médicos que le atienden aunque no tenga seguro. El precio baja según sus ingresos. Diga que no tiene seguro cuando llame.",
+    "vi": "Bác sĩ khám cho quý vị dù không có bảo hiểm. Giá giảm theo thu nhập. Hãy nói quý vị không có bảo hiểm khi gọi.",
+    "zh": "没有保险也可以看医生。收入越低价格越低。打电话时请说明您没有保险。",
+    "ar": "أطباء يعالجونك حتى بدون تأمين. السعر ينخفض حسب دخلك. قل إنك بدون تأمين عندما تتصل."
+   },
+   "how": {
+    "en": "People's Community Clinic: 512-478-4939. For CommUnityCare, call the MAP line 512-978-8130, option 1.",
+    "es": "People's Community Clinic: 512-478-4939. Para CommUnityCare, llame a la línea de MAP 512-978-8130, opción 1.",
+    "vi": "People's Community Clinic: 512-478-4939. Với CommUnityCare, gọi đường dây MAP 512-978-8130, bấm số 1.",
+    "zh": "People's Community Clinic：512-478-4939。CommUnityCare 请拨打 MAP 热线 512-978-8130，按 1。",
+    "ar": "People's Community Clinic: ‏512-478-4939. لـ CommUnityCare اتصل بخط MAP ‏512-978-8130، اضغط 1."
+   },
+   "needs": [
+    "health"
+   ],
+   "roles": [
+    "clinic"
+   ],
+   "coverage": {
+    "counties": [
+     "Travis"
+    ]
+   },
+   "qualifies": {
+    "en": "Anyone, with or without insurance. Prices go down with lower income.",
+    "es": "Cualquier persona, con o sin seguro. El precio baja con ingresos más bajos."
+   },
+   "bring": {
+    "en": "Photo ID, proof of income, any medicine bottles you take.",
+    "es": "Identificación, prueba de ingresos y los frascos de las medicinas que toma."
+   }
+  },
+  {
+   "id": "tenant",
+   "phone": "512-474-1961",
+   "url": "https://www.trla.org/atc",
+   "source": "https://www.trla.org/atc",
+   "checked": "2026-12-12",
+   "provider": "nonprofit",
+   "status": "verify",
+   "name": {
+    "en": "Free help with eviction and landlord problems (Austin Tenants Council)",
+    "es": "Ayuda gratis con desalojos y problemas con el dueño (Austin Tenants Council)",
+    "vi": "Giúp đỡ miễn phí về đuổi nhà và vấn đề với chủ nhà (Austin Tenants Council)",
+    "zh": "驱逐和房东问题免费帮助（Austin Tenants Council）",
+    "ar": "مساعدة مجانية في الإخلاء ومشاكل المالك (Austin Tenants Council)"
+   },
+   "why": {
+    "en": "Free counseling on eviction notices, repairs and discrimination, and help preparing for court. The City's emergency rent assistance closed in March 2026, so legal help is now the main City option.",
+    "es": "Asesoría gratis sobre avisos de desalojo, reparaciones y discriminación, y ayuda para prepararse para la corte. La ayuda de emergencia para la renta de la Ciudad cerró en marzo de 2026.",
+    "vi": "Tư vấn miễn phí về thông báo đuổi nhà, sửa chữa, phân biệt đối xử, và giúp chuẩn bị ra tòa. Chương trình hỗ trợ tiền nhà khẩn cấp của Thành phố đã đóng vào tháng 3 năm 2026.",
+    "zh": "免费咨询驱逐通知、维修和歧视问题，并帮助准备出庭。市政府的紧急房租援助已于 2026 年 3 月关闭。",
+    "ar": "استشارات مجانية حول إشعارات الإخلاء والإصلاحات والتمييز، ومساعدة في التحضير للمحكمة. أُغلق برنامج المدينة لمساعدة الإيجار الطارئة في مارس 2026."
+   },
+   "how": {
+    "en": "Call 512-474-1961 right away if you get a notice. Don't wait for the court date.",
+    "es": "Llame al 512-474-1961 en cuanto reciba un aviso. No espere a la fecha de la corte.",
+    "vi": "Liên lạc Austin Tenants Council (Texas RioGrande Legal Aid) ngay khi nhận được thông báo. Đừng đợi đến ngày ra tòa.",
+    "zh": "收到通知后请立即联系 Austin Tenants Council（Texas RioGrande Legal Aid）。不要等到开庭日。",
+    "ar": "تواصل مع Austin Tenants Council ‏(Texas RioGrande Legal Aid) فور استلامك إشعارًا. لا تنتظر موعد المحكمة."
+   },
+   "needs": [
+    "housing",
+    "legal"
+   ],
+   "roles": [
+    "tenant-help"
+   ],
+   "coverage": {
+    "counties": [
+     "Travis"
+    ]
+   },
+   "qualifies": {
+    "en": "Renters. Ask whether they serve your city.",
+    "es": "Inquilinos. Pregunte si atienden su ciudad."
+   },
+   "bring": {
+    "en": "Every notice or paper from your landlord or the court, your lease, rent receipts, photos of problems.",
+    "es": "Todos los avisos o papeles del dueño o de la corte, su contrato, recibos de renta y fotos de los problemas."
+   }
+  },
+  {
+   "id": "county-help",
+   "phone": "2-1-1",
+   "url": "https://www.traviscountytx.gov/images/health_human_services/Docs/fss-eng.pdf",
+   "source": "https://www.traviscountytx.gov/images/health_human_services/Docs/fss-eng.pdf",
+   "checked": "2026-12-12",
+   "provider": "county",
+   "status": "open",
+   "name": {
+    "en": "Travis County help with rent, utilities and prescriptions",
+    "es": "Ayuda del Condado de Travis con renta, servicios y medicinas",
+    "vi": "Quận Travis giúp tiền nhà, điện nước và thuốc",
+    "zh": "Travis 县房租、水电费和药费援助",
+    "ar": "مساعدة مقاطعة ترافيس في الإيجار والفواتير والأدوية"
+   },
+   "why": {
+    "en": "Travis County community centers help with rent or mortgage, utility bills and prescriptions, by appointment. There may be a waiting list.",
+    "es": "Los centros comunitarios del Condado de Travis ayudan con la renta o hipoteca, facturas de servicios y medicinas, con cita. Puede haber lista de espera.",
+    "vi": "Các trung tâm cộng đồng của Quận Travis giúp tiền thuê hoặc tiền trả góp nhà, hóa đơn điện nước và thuốc theo hẹn. Có thể phải chờ.",
+    "zh": "Travis 县社区中心可预约帮助支付房租或房贷、水电费和处方药费。可能需要排队等候。",
+    "ar": "تساعد المراكز المجتمعية في مقاطعة ترافيس في الإيجار أو الرهن العقاري وفواتير الخدمات والأدوية، بموعد. قد توجد قائمة انتظار."
+   },
+   "how": {
+    "en": "Call 2-1-1 or your nearest Travis County community center to get on the list. Centers are open Mon–Fri, 8 a.m.–5 p.m.",
+    "es": "Llame al 2-1-1 o al centro comunitario del condado más cercano. Abren de lunes a viernes, 8 a.m. a 5 p.m.",
+    "vi": "Gọi 2-1-1 hoặc trung tâm cộng đồng của Quận gần nhất. Mở cửa Thứ Hai–Thứ Sáu, 8 giờ sáng–5 giờ chiều.",
+    "zh": "拨打 2-1-1 或联系最近的县社区中心登记。周一至周五，上午 8 点至下午 5 点。",
+    "ar": "اتصل بالرقم 2-1-1 أو بأقرب مركز مجتمعي تابع للمقاطعة. مفتوحة من الاثنين إلى الجمعة، 8 صباحًا حتى 5 مساءً."
+   },
+   "needs": [
+    "housing",
+    "basics"
+   ],
+   "roles": [
+    "rent-help",
+    "bill-help"
+   ],
+   "coverage": {
+    "counties": [
+     "Travis"
+    ]
+   },
+   "qualifies": {
+    "en": "Low-income Travis County residents. There may be a waiting list.",
+    "es": "Residentes de bajos ingresos del condado de Travis. Puede haber lista de espera."
+   },
+   "bring": {
+    "en": "Photo ID, lease or bill, past-due or shutoff notice, proof of income.",
+    "es": "Identificación, contrato o factura, aviso de pago atrasado o de corte, prueba de ingresos."
+   }
+  },
+  {
+   "id": "caritas",
+   "needs": [
+    "housing",
+    "basics"
+   ],
+   "roles": [
+    "rent-help",
+    "homeless"
+   ],
+   "provider": "nonprofit",
+   "phone": "512-479-4610",
+   "url": "https://caritasofaustin.org/need-help/get-started",
+   "source": "https://caritasofaustin.org/contact",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "counties": [
+     "Travis"
+    ]
+   },
+   "name": {
+    "en": "Caritas of Austin",
+    "es": "Caritas of Austin"
+   },
+   "why": {
+    "en": "Helps people who are homeless or about to lose their home with housing, food and job help.",
+    "es": "Ayuda a personas sin hogar o a punto de perderlo con vivienda, comida y empleo."
+   },
+   "qualifies": {
+    "en": "People in the Austin area who are homeless or at risk. Call to ask about openings.",
+    "es": "Personas en el área de Austin sin hogar o en riesgo. Llame para preguntar si hay espacio."
+   },
+   "bring": {
+    "en": "Photo ID if you have it, any eviction or late-rent notice.",
+    "es": "Identificación si la tiene, cualquier aviso de desalojo o renta atrasada."
+   },
+   "how": {
+    "en": "Call 512-479-4610.",
+    "es": "Llame al 512-479-4610."
+   }
+  },
+  {
+   "id": "rathgeber",
+   "needs": [
+    "housing"
+   ],
+   "roles": [
+    "homeless",
+    "family-shelter"
+   ],
+   "provider": "nonprofit",
+   "phone": "737-256-6926",
+   "url": "https://salvationarmyaustin.org/texas-austin/faq",
+   "source": "https://salvationarmyaustin.org/texas-austin/faq",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "counties": [
+     "Travis",
+     "Williamson",
+     "Hays",
+     "Bastrop",
+     "Caldwell"
+    ]
+   },
+   "name": {
+    "en": "Salvation Army Rathgeber Center for Families (shelter)",
+    "es": "Centro Rathgeber del Ejército de Salvación para familias (refugio)"
+   },
+   "why": {
+    "en": "Emergency shelter where parents and children stay together, with case managers who help find housing and work. Family shelters are often full, so call early.",
+    "es": "Refugio de emergencia donde padres e hijos se quedan juntos, con ayuda para encontrar vivienda y trabajo. Los refugios para familias suelen estar llenos; llame pronto."
+   },
+   "qualifies": {
+    "en": "Families with children who have nowhere safe to stay.",
+    "es": "Familias con niños que no tienen un lugar seguro para quedarse."
+   },
+   "bring": {
+    "en": "IDs and birth certificates if you have them, medicines, children's school and medical papers.",
+    "es": "Identificaciones y actas de nacimiento si las tiene, medicinas, papeles escolares y médicos de los niños."
+   },
+   "how": {
+    "en": "Call 737-256-6926. 4613 Tannehill Lane, Building 1, Austin.",
+    "es": "Llame al 737-256-6926. 4613 Tannehill Lane, Building 1, Austin."
+   }
+  },
+  {
+   "id": "echo",
+   "needs": [
+    "housing"
+   ],
+   "roles": [
+    "homeless"
+   ],
+   "provider": "nonprofit",
+   "phone": "",
+   "url": "https://www.austinecho.org",
+   "source": "https://www.austinecho.org",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "counties": [
+     "Travis"
+    ]
+   },
+   "name": {
+    "en": "ECHO Coordinated Entry (the front door to housing programs)",
+    "es": "ECHO Entrada Coordinada (la puerta de entrada a programas de vivienda)"
+   },
+   "why": {
+    "en": "If you lose your home in Austin or Travis County, a trained worker asks about your situation and matches you to housing programs when a spot opens.",
+    "es": "Si pierde su hogar en Austin o el condado de Travis, un trabajador capacitado le hace preguntas y le conecta con programas de vivienda cuando haya espacio."
+   },
+   "qualifies": {
+    "en": "People who are homeless or about to be in Austin and Travis County.",
+    "es": "Personas sin hogar o a punto de estarlo en Austin y el condado de Travis."
+   },
+   "bring": {
+    "en": "Nothing is required to start. Bring ID if you have it.",
+    "es": "No necesita nada para empezar. Traiga identificación si la tiene."
+   },
+   "how": {
+    "en": "Ask Caritas, a shelter or 2-1-1 to connect you to Coordinated Entry. No public phone was found.",
+    "es": "Pida a Caritas, a un refugio o al 2-1-1 que le conecten con Entrada Coordinada. No encontramos un teléfono público."
+   }
+  },
+  {
+   "id": "rr-serving-center",
+   "needs": [
+    "housing",
+    "basics"
+   ],
+   "roles": [
+    "rent-help",
+    "bill-help"
+   ],
+   "provider": "nonprofit",
+   "phone": "512-244-2431",
+   "url": "https://www.roundrocktexas.gov/city-departments/utility-billing",
+   "source": "https://www.roundrocktexas.gov/city-departments/utility-billing",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "cities": [
+     "Round Rock"
+    ]
+   },
+   "name": {
+    "en": "Round Rock Area Serving Center",
+    "es": "Round Rock Area Serving Center"
+   },
+   "why": {
+    "en": "Listed by the City of Round Rock for limited help with rent and utility bills.",
+    "es": "La Ciudad de Round Rock lo recomienda para ayuda limitada con renta y facturas."
+   },
+   "qualifies": {
+    "en": "Residents of their service area. Call to confirm hours and whether funds are available.",
+    "es": "Residentes de su área de servicio. Llame para confirmar horario y si hay fondos."
+   },
+   "bring": {
+    "en": "Photo ID, lease, the past-due bill or notice, proof of income.",
+    "es": "Identificación, contrato, la factura vencida o el aviso, prueba de ingresos."
+   },
+   "how": {
+    "en": "Call 512-244-2431.",
+    "es": "Llame al 512-244-2431."
+   }
+  },
+  {
+   "id": "st-william",
+   "needs": [
+    "housing",
+    "basics"
+   ],
+   "roles": [
+    "rent-help",
+    "bill-help"
+   ],
+   "provider": "nonprofit",
+   "phone": "512-255-2330",
+   "url": "https://www.roundrocktexas.gov/city-departments/utility-billing",
+   "source": "https://www.roundrocktexas.gov/city-departments/utility-billing",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "cities": [
+     "Round Rock"
+    ]
+   },
+   "name": {
+    "en": "St. William Catholic Church (St. Vincent de Paul)",
+    "es": "St. William Catholic Church (St. Vincent de Paul)"
+   },
+   "why": {
+    "en": "Listed by the City of Round Rock for limited help with rent and utility bills.",
+    "es": "La Ciudad de Round Rock lo recomienda para ayuda limitada con renta y facturas."
+   },
+   "qualifies": {
+    "en": "Residents of their service area. Call to confirm hours and whether funds are available.",
+    "es": "Residentes de su área de servicio. Llame para confirmar horario y si hay fondos."
+   },
+   "bring": {
+    "en": "Photo ID, lease, the past-due bill or notice, proof of income.",
+    "es": "Identificación, contrato, la factura vencida o el aviso, prueba de ingresos."
+   },
+   "how": {
+    "en": "Call 512-255-2330.",
+    "es": "Llame al 512-255-2330."
+   }
+  },
+  {
+   "id": "snap",
+   "phone": "2-1-1",
+   "url": "https://www.yourtexasbenefits.com",
+   "source": "https://www.austintexas.gov/page/food-system-improving-food-access",
+   "checked": "2026-12-12",
+   "provider": "state",
+   "status": "open",
+   "name": {
+    "en": "SNAP food benefits",
+    "es": "Beneficios de comida SNAP",
+    "vi": "Trợ cấp thực phẩm SNAP",
+    "zh": "SNAP 食品补助",
+    "ar": "مساعدات الطعام SNAP"
+   },
+   "why": {
+    "en": "Monthly money on a card to buy groceries. The Central Texas Food Bank can help you fill out the application for free.",
+    "es": "Dinero mensual en una tarjeta para comprar comida. El Central Texas Food Bank le puede ayudar a llenar la solicitud gratis.",
+    "vi": "Tiền hằng tháng nạp vào thẻ để mua thực phẩm. Central Texas Food Bank có thể giúp quý vị điền đơn miễn phí.",
+    "zh": "每月存入卡中的钱，用于购买食品。Central Texas Food Bank 可以免费帮您填写申请表。",
+    "ar": "مبلغ شهري على بطاقة لشراء الطعام. يمكن لبنك الطعام Central Texas Food Bank مساعدتك في تعبئة الطلب مجانًا."
+   },
+   "how": {
+    "en": "Apply at YourTexasBenefits.com or call 2-1-1 and ask for an interpreter.",
+    "es": "Solicite en YourTexasBenefits.com o llame al 2-1-1.",
+    "vi": "Nộp đơn tại YourTexasBenefits.com hoặc gọi 2-1-1 và xin thông dịch viên.",
+    "zh": "在 YourTexasBenefits.com 申请，或拨打 2-1-1 并要求翻译员。",
+    "ar": "قدّم طلبك على YourTexasBenefits.com أو اتصل بالرقم 2-1-1 واطلب مترجمًا."
+   },
+   "needs": [
+    "basics"
+   ],
+   "roles": [
+    "food",
+    "benefits"
+   ],
+   "coverage": {
+    "all": true
+   },
+   "qualifies": {
+    "en": "Low-income households in Texas. Many immigrants with legal status qualify; children may qualify even if parents do not.",
+    "es": "Hogares de bajos ingresos en Texas."
+   },
+   "bring": {
+    "en": "ID, proof of income, rent and utility costs.",
+    "es": "Identificación, prueba de ingresos, costos de renta y servicios."
+   }
+  },
+  {
+   "id": "foodbank",
+   "phone": "512-684-2559",
+   "url": "https://www.centraltexasfoodbank.org/how-use-find-food-now",
+   "source": "https://www.centraltexasfoodbank.org/how-use-find-food-now",
+   "checked": "2026-12-12",
+   "provider": "nonprofit",
+   "status": "verify",
+   "name": {
+    "en": "Central Texas Food Bank: free food near you",
+    "es": "Central Texas Food Bank: comida gratis cerca de usted",
+    "vi": "Central Texas Food Bank: thực phẩm miễn phí gần quý vị",
+    "zh": "Central Texas Food Bank：附近的免费食品",
+    "ar": "Central Texas Food Bank: طعام مجاني بالقرب منك"
+   },
+   "why": {
+    "en": "Hundreds of free food pantries and mobile food sites. Enter your ZIP code in \"Find Food Now\" on their website.",
+    "es": "Cientos de despensas y sitios móviles de comida gratis. Escriba su código postal en \"Find Food Now\" en su sitio web.",
+    "vi": "Hàng trăm kho thực phẩm và điểm phát thực phẩm lưu động miễn phí. Nhập mã ZIP vào \"Find Food Now\" trên trang web.",
+    "zh": "数百个免费食品分发点和流动食品站。在其网站的 \"Find Food Now\" 中输入邮政编码即可查找。",
+    "ar": "مئات بنوك الطعام ونقاط التوزيع المتنقلة المجانية. أدخل الرمز البريدي في \"Find Food Now\" على موقعهم."
+   },
+   "how": {
+    "en": "Search by ZIP code online, or call 512-684-2559 to check for closures. You can also dial 2-1-1.",
+    "es": "Busque por código postal en línea, o llame al 512-684-2559 para saber si hay cierres. También puede marcar 2-1-1.",
+    "vi": "Tìm theo mã ZIP trên mạng, hoặc gọi 512-684-2559 để hỏi ngày nghỉ. Quý vị cũng có thể gọi 2-1-1.",
+    "zh": "在网上按邮政编码搜索，或拨打 512-684-2559 了解是否关闭。也可以拨打 2-1-1。",
+    "ar": "ابحث بالرمز البريدي عبر الإنترنت، أو اتصل بالرقم 512-684-2559 لمعرفة الإغلاقات. يمكنك أيضًا الاتصال بالرقم 2-1-1."
+   },
+   "needs": [
+    "basics"
+   ],
+   "roles": [
+    "food"
+   ],
+   "coverage": {
+    "counties": [
+     "Travis",
+     "Williamson",
+     "Hays",
+     "Bastrop",
+     "Caldwell"
+    ]
+   },
+   "qualifies": {
+    "en": "Anyone who needs food.",
+    "es": "Cualquier persona que necesite comida."
+   },
+   "bring": {
+    "en": "Usually nothing. Some pantries ask for ID or proof of address.",
+    "es": "Por lo general nada. Algunas despensas piden identificación o comprobante de domicilio."
+   }
+  },
+  {
+   "id": "pantry",
+   "phone": "512-972-5159",
+   "url": "https://www.austintexas.gov/health/news/need-food-assistance-continues-austin-public-health-serves-more-101800-austinites-basic",
+   "source": "https://www.austintexas.gov/health/news/need-food-assistance-continues-austin-public-health-serves-more-101800-austinites-basic",
+   "checked": "2026-12-12",
+   "provider": "city",
+   "status": "open",
+   "name": {
+    "en": "Free food at City Neighborhood Centers",
+    "es": "Comida gratis en los Centros Vecinales de la Ciudad",
+    "vi": "Thực phẩm miễn phí tại Trung tâm Khu phố của Thành phố",
+    "zh": "市社区中心免费食品",
+    "ar": "طعام مجاني في مراكز الأحياء التابعة للمدينة"
+   },
+   "why": {
+    "en": "Food pantries, bus passes and help applying for benefits. St. John 512-972-5159 · East Austin 512-972-6650 · Dove Springs 512-972-6699.",
+    "es": "Despensas de comida, pases de autobús y ayuda para solicitar beneficios. St. John 512-972-5159 · East Austin 512-972-6650 · Dove Springs 512-972-6699.",
+    "vi": "Kho thực phẩm, vé xe buýt và giúp nộp đơn trợ cấp. St. John 512-972-5159 · East Austin 512-972-6650 · Dove Springs 512-972-6699.",
+    "zh": "食品分发、公交卡以及申请福利的帮助。St. John 512-972-5159 · East Austin 512-972-6650 · Dove Springs 512-972-6699。",
+    "ar": "بنوك طعام وتذاكر حافلات ومساعدة في التقديم على المساعدات. St. John ‏512-972-5159 · East Austin ‏512-972-6650 · Dove Springs ‏512-972-6699."
+   },
+   "how": {
+    "en": "Call your nearest center first. Most pantries need an appointment.",
+    "es": "Llame primero al centro más cercano. La mayoría necesita cita.",
+    "vi": "Gọi trung tâm gần nhất trước. Hầu hết cần hẹn trước.",
+    "zh": "请先致电最近的中心。大多数需要预约。",
+    "ar": "اتصل بأقرب مركز أولًا. معظمها يحتاج إلى موعد."
+   },
+   "needs": [
+    "basics"
+   ],
+   "roles": [
+    "food"
+   ],
+   "coverage": {
+    "cities": [
+     "Austin"
+    ]
+   },
+   "qualifies": {
+    "en": "Austin residents. Call for an appointment.",
+    "es": "Residentes de Austin. Llame para hacer cita."
+   },
+   "bring": {
+    "en": "Photo ID and proof of address.",
+    "es": "Identificación y comprobante de domicilio."
+   }
+  },
+  {
+   "id": "wic",
+   "phone": "3-1-1",
+   "url": "https://www.austintexas.gov/health/programs/women-infants-and-children-wic",
+   "source": "https://www.austintexas.gov/health/programs/women-infants-and-children-wic",
+   "checked": "2026-12-12",
+   "provider": "city",
+   "status": "open",
+   "name": {
+    "en": "WIC for pregnant women, new moms and young children",
+    "es": "WIC para embarazadas, mamás nuevas y niños pequeños",
+    "vi": "WIC cho phụ nữ mang thai, bà mẹ mới sinh và trẻ nhỏ",
+    "zh": "WIC：孕妇、新妈妈和幼儿营养项目",
+    "ar": "برنامج WIC للحوامل والأمهات الجدد والأطفال الصغار"
+   },
+   "why": {
+    "en": "Free healthy food, nutrition help and breastfeeding support from Austin Public Health.",
+    "es": "Comida saludable gratis, ayuda con nutrición y apoyo para la lactancia de Austin Public Health.",
+    "vi": "Thực phẩm lành mạnh miễn phí, tư vấn dinh dưỡng và hỗ trợ cho con bú từ Austin Public Health.",
+    "zh": "Austin Public Health 提供免费健康食品、营养指导和母乳喂养支持。",
+    "ar": "طعام صحي مجاني ونصائح غذائية ودعم للرضاعة الطبيعية من Austin Public Health."
+   },
+   "how": {
+    "en": "Apply on the City WIC page or call 3-1-1 to find the nearest WIC office.",
+    "es": "Solicite en la página de WIC de la Ciudad o llame al 3-1-1 para encontrar la oficina más cercana.",
+    "vi": "Nộp đơn trên trang WIC của Thành phố hoặc gọi 3-1-1 để tìm văn phòng gần nhất.",
+    "zh": "在市政府 WIC 页面申请，或拨打 3-1-1 查找最近的 WIC 办公室。",
+    "ar": "قدّم الطلب عبر صفحة WIC التابعة للمدينة أو اتصل بالرقم 3-1-1 لمعرفة أقرب مكتب."
+   },
+   "needs": [
+    "basics",
+    "health"
+   ],
+   "roles": [
+    "food"
+   ],
+   "coverage": {
+    "counties": [
+     "Travis"
+    ]
+   },
+   "qualifies": {
+    "en": "Pregnant women, new mothers, and children under 5 with low or moderate income.",
+    "es": "Embarazadas, mamás nuevas y niños menores de 5 años con ingresos bajos o moderados."
+   },
+   "bring": {
+    "en": "ID, proof of address and income, child's immunization record.",
+    "es": "Identificación, comprobante de domicilio e ingresos, cartilla de vacunas del niño."
+   }
+  },
+  {
+   "id": "cap",
+   "phone": "512-494-9400",
+   "url": "https://austinbillhelp.com",
+   "source": "https://services.austintexas.gov/edims/document.cfm?id=432321",
+   "checked": "2026-12-12",
+   "provider": "city",
+   "status": "open",
+   "name": {
+    "en": "Utility bill discount (Customer Assistance Program)",
+    "es": "Descuento en la factura de luz y agua (Programa de Asistencia al Cliente)",
+    "vi": "Giảm giá hóa đơn điện nước (Chương trình Hỗ trợ Khách hàng)",
+    "zh": "水电费折扣（客户援助计划）",
+    "ar": "خصم على فاتورة الكهرباء والماء (برنامج مساعدة العملاء)"
+   },
+   "why": {
+    "en": "Up to $90/month off Austin Energy and Austin Water bills. If anyone in your home gets SNAP, Medicaid, CHIP or SSI, you may already be enrolled. Check your bill.",
+    "es": "Hasta $90 al mes de descuento en Austin Energy y Austin Water. Si alguien en su hogar recibe SNAP, Medicaid, CHIP o SSI, es posible que ya esté inscrito. Revise su factura.",
+    "vi": "Giảm đến $90 mỗi tháng cho hóa đơn Austin Energy và Austin Water. Nếu có người trong nhà nhận SNAP, Medicaid, CHIP hoặc SSI, quý vị có thể đã được ghi danh. Hãy kiểm tra hóa đơn.",
+    "zh": "Austin Energy 和 Austin Water 账单每月最多减免 $90。如果您家中有人领取 SNAP、Medicaid、CHIP 或 SSI，您可能已自动加入。请查看您的账单。",
+    "ar": "خصم يصل إلى 90 دولارًا شهريًا على فواتير Austin Energy وAustin Water. إذا كان أحد أفراد أسرتك يحصل على SNAP أو Medicaid أو CHIP أو SSI، فقد تكون مسجلًا بالفعل. تحقق من فاتورتك."
+   },
+   "how": {
+    "en": "Apply at AustinBillHelp.com, call 512-494-9400, or text BILLS to 238398.",
+    "es": "Solicite en AustinBillHelp.com, llame al 512-494-9400 o envíe BILLS por mensaje al 238398.",
+    "vi": "Nộp đơn tại AustinBillHelp.com, gọi 512-494-9400, hoặc nhắn tin BILLS đến 238398.",
+    "zh": "在 AustinBillHelp.com 申请，拨打 512-494-9400，或发短信 BILLS 到 238398。",
+    "ar": "قدّم طلبك على AustinBillHelp.com، أو اتصل بالرقم 512-494-9400، أو أرسل كلمة BILLS إلى 238398."
+   },
+   "needs": [
+    "basics",
+    "services"
+   ],
+   "roles": [
+    "bill-help"
+   ],
+   "coverage": {
+    "cities": [
+     "Austin"
+    ]
+   },
+   "qualifies": {
+    "en": "Austin Energy or Austin Water customers at or below 200% of the poverty level, or on SNAP, Medicaid, CHIP or SSI.",
+    "es": "Clientes de Austin Energy o Austin Water con ingresos de hasta 200% del nivel de pobreza, o que reciben SNAP, Medicaid, CHIP o SSI."
+   },
+   "bring": {
+    "en": "Your utility account number and proof of income or benefits.",
+    "es": "Su número de cuenta y prueba de ingresos o beneficios."
+   }
+  },
+  {
+   "id": "lifeline",
+   "phone": "1-866-454-8387",
+   "url": "https://www.texaslifeline.org",
+   "source": "https://grantsights.com/blog/texas-lifeline",
+   "checked": "2026-12-12",
+   "provider": "state",
+   "status": "verify",
+   "name": {
+    "en": "Discount on phone or internet (Texas Lifeline)",
+    "es": "Descuento en teléfono o internet (Texas Lifeline)",
+    "vi": "Giảm giá điện thoại hoặc internet (Texas Lifeline)",
+    "zh": "电话或网络费折扣（Texas Lifeline）",
+    "ar": "خصم على الهاتف أو الإنترنت (Texas Lifeline)"
+   },
+   "why": {
+    "en": "A monthly discount on phone or internet if someone in your home gets SNAP, Medicaid or SSI, or your income is low. Texas runs its own application.",
+    "es": "Un descuento mensual en teléfono o internet si alguien en su casa recibe SNAP, Medicaid o SSI, o si sus ingresos son bajos. Texas tiene su propia solicitud.",
+    "vi": "Giảm giá hằng tháng cho điện thoại hoặc internet nếu có người trong nhà nhận SNAP, Medicaid hoặc SSI, hoặc thu nhập thấp. Texas có đơn riêng.",
+    "zh": "如果家中有人领取 SNAP、Medicaid 或 SSI，或收入较低，每月可获得电话或网络费折扣。德州有自己的申请系统。",
+    "ar": "خصم شهري على الهاتف أو الإنترنت إذا كان أحد أفراد أسرتك يحصل على SNAP أو Medicaid أو SSI، أو إذا كان دخلك منخفضًا. لتكساس طلب خاص بها."
+   },
+   "how": {
+    "en": "Apply at TexasLifeline.org or call 1-866-454-8387.",
+    "es": "Solicite en TexasLifeline.org o llame al 1-866-454-8387.",
+    "vi": "Nộp đơn tại TexasLifeline.org hoặc gọi 1-866-454-8387.",
+    "zh": "在 TexasLifeline.org 申请，或拨打 1-866-454-8387。",
+    "ar": "قدّم طلبك على TexasLifeline.org أو اتصل بالرقم 1-866-454-8387."
+   },
+   "needs": [
+    "basics"
+   ],
+   "roles": [
+    "bill-help"
+   ],
+   "coverage": {
+    "all": true
+   },
+   "qualifies": {
+    "en": "Households on SNAP, Medicaid or SSI, or with low income.",
+    "es": "Hogares con SNAP, Medicaid o SSI, o con ingresos bajos."
+   },
+   "bring": {
+    "en": "Proof of benefits or income.",
+    "es": "Prueba de beneficios o ingresos."
+   }
+  },
+  {
+   "id": "transit",
+   "phone": "",
+   "url": "https://www.capmetro.org/rfid",
+   "source": "https://www.capmetro.org/fare/general-fares-overview/equifare",
+   "checked": "2026-12-12",
+   "provider": "regional",
+   "status": "verify",
+   "name": {
+    "en": "Cheaper bus fares (CapMetro)",
+    "es": "Pasajes de autobús más baratos (CapMetro)",
+    "vi": "Vé xe buýt rẻ hơn (CapMetro)",
+    "zh": "更便宜的公交车费（CapMetro）",
+    "ar": "أجرة حافلات أرخص (CapMetro)"
+   },
+   "why": {
+    "en": "Kids 18 and under ride free. Starting January 10, 2027, half-price Reduced Fare covers households at or below 150% of the poverty level. Equifare riders move over automatically.",
+    "es": "Los menores de 18 años viajan gratis. Desde el 10 de enero de 2027, la Tarifa Reducida a mitad de precio incluye hogares con ingresos de hasta 150% del nivel de pobreza. Quienes tienen Equifare pasan automáticamente.",
+    "vi": "Trẻ em từ 18 tuổi trở xuống đi miễn phí. Từ ngày 10 tháng 1 năm 2027, Vé Giảm Giá nửa giá áp dụng cho hộ có thu nhập bằng hoặc dưới 150% mức nghèo. Người đang dùng Equifare được chuyển tự động.",
+    "zh": "18 岁及以下儿童免费乘车。自 2027 年 1 月 10 日起，半价优惠票适用于收入不超过贫困线 150% 的家庭。现有 Equifare 用户将自动转入。",
+    "ar": "الأطفال حتى 18 عامًا يركبون مجانًا. اعتبارًا من 10 يناير 2027، تشمل الأجرة المخفضة بنصف السعر الأسر التي يبلغ دخلها 150% من خط الفقر أو أقل. ينتقل مستخدمو Equifare تلقائيًا."
+   },
+   "how": {
+    "en": "Apply on the CapMetro Reduced Fare page or at the Transit Store, 1705 Guadalupe St.",
+    "es": "Solicite en la página de Tarifa Reducida de CapMetro o en la Transit Store, 1705 Guadalupe St.",
+    "vi": "Nộp đơn trên trang Reduced Fare của CapMetro hoặc tại Transit Store, 1705 Guadalupe St.",
+    "zh": "在 CapMetro 优惠票页面或 Transit Store（1705 Guadalupe St.）申请。",
+    "ar": "قدّم الطلب عبر صفحة الأجرة المخفضة على موقع CapMetro أو في Transit Store، ‏1705 Guadalupe St."
+   },
+   "needs": [
+    "basics"
+   ],
+   "roles": [
+    "transit"
+   ],
+   "coverage": {
+    "cities": [
+     "Austin",
+     "Leander",
+     "Manor"
+    ]
+   },
+   "qualifies": {
+    "en": "From January 10, 2027: households at or below 150% of the poverty level, seniors, veterans, people with disabilities. Kids 18 and under ride free.",
+    "es": "Desde el 10 de enero de 2027: hogares con ingresos de hasta 150% del nivel de pobreza, adultos mayores, veteranos y personas con discapacidad. Menores de 18 viajan gratis."
+   },
+   "bring": {
+    "en": "Photo ID and proof of income or benefits.",
+    "es": "Identificación y prueba de ingresos o beneficios."
+   }
+  },
+  {
+   "id": "trla",
+   "needs": [
+    "legal",
+    "housing"
+   ],
+   "roles": [
+    "legal-aid"
+   ],
+   "provider": "nonprofit",
+   "phone": "888-988-9996",
+   "url": "https://www.trla.org",
+   "source": "https://www.sll.texas.gov/self-help/where-to-go-for-help/legal-hotlines",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "all": true
+   },
+   "name": {
+    "en": "Texas RioGrande Legal Aid (free lawyers)",
+    "es": "Texas RioGrande Legal Aid (abogados gratis)"
+   },
+   "why": {
+    "en": "Free civil legal help for low-income Texans: housing, family, benefits, work and more.",
+    "es": "Ayuda legal civil gratis para tejanos de bajos ingresos: vivienda, familia, beneficios, trabajo y más."
+   },
+   "qualifies": {
+    "en": "Low-income residents. They will ask about income and your problem.",
+    "es": "Residentes de bajos ingresos. Le preguntarán sobre sus ingresos y su problema."
+   },
+   "bring": {
+    "en": "All papers about your problem, photo ID, proof of income.",
+    "es": "Todos los papeles sobre su problema, identificación, prueba de ingresos."
+   },
+   "how": {
+    "en": "Call 888-988-9996.",
+    "es": "Llame al 888-988-9996."
+   }
+  },
+  {
+   "id": "lawhelp",
+   "phone": "",
+   "url": "https://texaslawhelp.org",
+   "source": "https://texaslawhelp.org/contact-us",
+   "checked": "2026-12-12",
+   "provider": "nonprofit",
+   "status": "open",
+   "name": {
+    "en": "Free legal information for Texans (TexasLawHelp.org)",
+    "es": "Información legal gratis para tejanos (TexasLawHelp.org)",
+    "vi": "Thông tin pháp lý miễn phí cho người dân Texas (TexasLawHelp.org)",
+    "zh": "德州免费法律信息（TexasLawHelp.org）",
+    "ar": "معلومات قانونية مجانية لسكان تكساس (TexasLawHelp.org)"
+   },
+   "why": {
+    "en": "Plain-language guides and forms for family, housing, work and benefits problems, plus a way to apply for free legal aid.",
+    "es": "Guías y formularios sencillos sobre familia, vivienda, trabajo y beneficios, y una forma de pedir ayuda legal gratis.",
+    "vi": "Hướng dẫn và mẫu đơn dễ hiểu về gia đình, nhà ở, việc làm và trợ cấp, và cách xin trợ giúp pháp lý miễn phí.",
+    "zh": "关于家庭、住房、工作和福利问题的简明指南和表格，并可申请免费法律援助。",
+    "ar": "أدلة ونماذج بلغة بسيطة لمشاكل الأسرة والسكن والعمل والمساعدات، وطريقة لطلب مساعدة قانونية مجانية."
+   },
+   "how": {
+    "en": "Visit TexasLawHelp.org. For eviction, also contact the Austin Tenants Council.",
+    "es": "Visite TexasLawHelp.org. Si es un desalojo, comuníquese también con Austin Tenants Council.",
+    "vi": "Truy cập TexasLawHelp.org. Nếu bị đuổi nhà, hãy liên lạc thêm Austin Tenants Council.",
+    "zh": "访问 TexasLawHelp.org。如遇驱逐，也请联系 Austin Tenants Council。",
+    "ar": "زر موقع TexasLawHelp.org. في حالة الإخلاء، تواصل أيضًا مع Austin Tenants Council."
+   },
+   "needs": [
+    "legal"
+   ],
+   "roles": [
+    "legal-info"
+   ],
+   "coverage": {
+    "all": true
+   },
+   "qualifies": {
+    "en": "Anyone in Texas.",
+    "es": "Cualquier persona en Texas."
+   },
+   "bring": {
+    "en": "Nothing needed to read the guides.",
+    "es": "No necesita nada para leer las guías."
+   }
+  },
+  {
+   "id": "immigration",
+   "phone": "512-478-0546",
+   "url": "https://www.immigrationlawhelp.org/organization.393328-American_Gateways_Austin_Office",
+   "source": "https://gomigratio.com/us/advisers/american-gateways-tx",
+   "checked": "2026-12-12",
+   "provider": "nonprofit",
+   "status": "verify",
+   "name": {
+    "en": "Free or low-cost immigration legal help (American Gateways)",
+    "es": "Ayuda legal de inmigración gratis o de bajo costo (American Gateways)",
+    "vi": "Trợ giúp pháp lý di trú miễn phí hoặc giá thấp (American Gateways)",
+    "zh": "免费或低价移民法律帮助（American Gateways）",
+    "ar": "مساعدة قانونية مجانية أو منخفضة التكلفة في الهجرة (American Gateways)"
+   },
+   "why": {
+    "en": "A nonprofit recognized by the U.S. Department of Justice that helps low-income immigrants with asylum, family cases and more. Avoid \"notarios\": only lawyers and accredited representatives can give immigration advice.",
+    "es": "Organización sin fines de lucro reconocida por el Departamento de Justicia que ayuda a inmigrantes de bajos ingresos con asilo, casos familiares y más. Cuidado con los \"notarios\": solo abogados y representantes acreditados pueden dar consejos de inmigración.",
+    "vi": "Tổ chức phi lợi nhuận được Bộ Tư pháp Hoa Kỳ công nhận, giúp người nhập cư thu nhập thấp về tị nạn, hồ sơ gia đình và nhiều việc khác. Chỉ luật sư và đại diện được công nhận mới được tư vấn di trú.",
+    "zh": "经美国司法部认可的非营利组织，为低收入移民提供庇护、家庭案件等法律帮助。只有律师和经认可的代表才能提供移民建议，请小心冒充者。",
+    "ar": "منظمة غير ربحية معترف بها من وزارة العدل الأمريكية تساعد المهاجرين ذوي الدخل المنخفض في اللجوء وقضايا الأسرة وغيرها. فقط المحامون والممثلون المعتمدون يحق لهم تقديم نصائح الهجرة."
+   },
+   "how": {
+    "en": "Call 512-478-0546. Office: 314 E Highland Mall Blvd, Suite 501.",
+    "es": "Llame al 512-478-0546. Oficina: 314 E Highland Mall Blvd, Suite 501.",
+    "vi": "Gọi 512-478-0546. Văn phòng: 314 E Highland Mall Blvd, Suite 501.",
+    "zh": "拨打 512-478-0546。办公室：314 E Highland Mall Blvd, Suite 501。",
+    "ar": "اتصل بالرقم 512-478-0546. المكتب: 314 E Highland Mall Blvd, Suite 501."
+   },
+   "needs": [
+    "legal"
+   ],
+   "roles": [
+    "immigration"
+   ],
+   "coverage": {
+    "counties": [
+     "Travis",
+     "Williamson",
+     "Hays",
+     "Bastrop",
+     "Caldwell"
+    ]
+   },
+   "qualifies": {
+    "en": "Low-income immigrants in Central Texas.",
+    "es": "Inmigrantes de bajos ingresos en el centro de Texas."
+   },
+   "bring": {
+    "en": "All immigration papers and notices you have.",
+    "es": "Todos sus papeles y avisos de inmigración."
+   }
+  },
+  {
+   "id": "austin-311",
+   "needs": [
+    "services",
+    "environment"
+   ],
+   "roles": [
+    "city-services"
+   ],
+   "provider": "city",
+   "phone": "3-1-1",
+   "url": "https://www.austintexas.gov/department/311",
+   "source": "https://www.languageline.com/blog/case-study-multilingual-services-deliver-equal-access-for-austin-311",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "cities": [
+     "Austin"
+    ]
+   },
+   "name": {
+    "en": "City of Austin services",
+    "es": "Servicios de la Ciudad de Austin"
+   },
+   "why": {
+    "en": "Austin 3-1-1 takes reports about potholes, blocked storm drains, code problems like unsafe buildings, trash and more, with interpreters.",
+    "es": "Austin 3-1-1 recibe reportes de baches, drenajes tapados, problemas de código como edificios inseguros, basura y más, con intérpretes."
+   },
+   "qualifies": {
+    "en": "Anyone in the city.",
+    "es": "Cualquier persona en la ciudad."
+   },
+   "bring": {
+    "en": "The exact location (nearest cross streets), what you see, and photos if it is safe.",
+    "es": "El lugar exacto (calles cercanas), lo que ve y fotos si es seguro."
+   },
+   "how": {
+    "en": "Call 3-1-1 (or 512-974-2000), or use the Austin 3-1-1 app.",
+    "es": "Llame al 3-1-1 (o al 512-974-2000), o use la app Austin 3-1-1."
+   }
+  },
+  {
+   "id": "round-rock",
+   "needs": [
+    "services",
+    "environment"
+   ],
+   "roles": [
+    "city-services"
+   ],
+   "provider": "city",
+   "phone": "512-218-5460",
+   "url": "https://www.roundrocktexas.gov/city-departments/utility-billing",
+   "source": "https://www.roundrocktexas.gov/city-departments/utility-billing",
+   "checked": "2026-12-12",
+   "status": "verify",
+   "coverage": {
+    "cities": [
+     "Round Rock"
+    ]
+   },
+   "name": {
+    "en": "City of Round Rock services",
+    "es": "Servicios de la Ciudad de Round Rock"
+   },
+   "why": {
+    "en": "Round Rock Utility Billing handles water, wastewater, garbage and recycling.",
+    "es": "La oficina de servicios de Round Rock atiende agua, drenaje, basura y reciclaje."
+   },
+   "qualifies": {
+    "en": "Anyone in the city.",
+    "es": "Cualquier persona en la ciudad."
+   },
+   "bring": {
+    "en": "The exact location (nearest cross streets), what you see, and photos if it is safe.",
+    "es": "El lugar exacto (calles cercanas), lo que ve y fotos si es seguro."
+   },
+   "how": {
+    "en": "Call 512-218-5460. For streets and drainage, ask them to transfer you. Police non-emergency: 512-218-5500.",
+    "es": "Llame al 512-218-5460. Para calles y drenaje, pida que le transfieran. Policía (no emergencia): 512-218-5500."
+   }
+  },
+  {
+   "id": "georgetown",
+   "needs": [
+    "services",
+    "environment"
+   ],
+   "roles": [
+    "city-services"
+   ],
+   "provider": "city",
+   "phone": "512-930-3640",
+   "url": "https://georgetowntexas.gov/utilities/customer_care/utility_outages/index.php",
+   "source": "https://georgetowntexas.gov/utilities/customer_care/utility_outages/index.php",
+   "checked": "2026-12-12",
+   "status": "verify",
+   "coverage": {
+    "cities": [
+     "Georgetown"
+    ]
+   },
+   "name": {
+    "en": "City of Georgetown services",
+    "es": "Servicios de la Ciudad de Georgetown"
+   },
+   "why": {
+    "en": "Georgetown Utility Systems customer care handles electric and water service and outages.",
+    "es": "Atención al cliente de Georgetown Utility Systems para luz, agua y cortes de servicio."
+   },
+   "qualifies": {
+    "en": "Anyone in the city.",
+    "es": "Cualquier persona en la ciudad."
+   },
+   "bring": {
+    "en": "The exact location (nearest cross streets), what you see, and photos if it is safe.",
+    "es": "El lugar exacto (calles cercanas), lo que ve y fotos si es seguro."
+   },
+   "how": {
+    "en": "Call 512-930-3640.",
+    "es": "Llame al 512-930-3640."
+   }
+  },
+  {
+   "id": "san-marcos",
+   "needs": [
+    "services",
+    "environment"
+   ],
+   "roles": [
+    "city-services"
+   ],
+   "provider": "city",
+   "phone": "512-393-8000",
+   "url": "https://www.sanmarcostx.gov/209/SMTX-Connect-Report-an-Issue",
+   "source": "https://www.sanmarcostx.gov/101/Services",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "cities": [
+     "San Marcos"
+    ]
+   },
+   "name": {
+    "en": "City of San Marcos services",
+    "es": "Servicios de la Ciudad de San Marcos"
+   },
+   "why": {
+    "en": "Report street, drainage and other city problems through SMTX Connect or the city line.",
+    "es": "Reporte problemas de calles, drenaje y otros servicios por SMTX Connect o la línea de la ciudad."
+   },
+   "qualifies": {
+    "en": "Anyone in the city.",
+    "es": "Cualquier persona en la ciudad."
+   },
+   "bring": {
+    "en": "The exact location (nearest cross streets), what you see, and photos if it is safe.",
+    "es": "El lugar exacto (calles cercanas), lo que ve y fotos si es seguro."
+   },
+   "how": {
+    "en": "Call 512-393-8000. Electric and water emergencies: 512-393-8300.",
+    "es": "Llame al 512-393-8000. Emergencias de luz y agua: 512-393-8300."
+   }
+  },
+  {
+   "id": "cedar-park",
+   "needs": [
+    "services",
+    "environment"
+   ],
+   "roles": [
+    "city-services"
+   ],
+   "provider": "city",
+   "phone": "512-401-5000",
+   "url": "https://www.cedarparktexas.gov/273/Report-It",
+   "source": "https://www.cedarparktexas.gov/273/Report-It",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "cities": [
+     "Cedar Park"
+    ]
+   },
+   "name": {
+    "en": "City of Cedar Park services",
+    "es": "Servicios de la Ciudad de Cedar Park"
+   },
+   "why": {
+    "en": "Use Cedar Park's \"Report It\" page for potholes, drainage and other city problems.",
+    "es": "Use la página \"Report It\" de Cedar Park para baches, drenaje y otros problemas."
+   },
+   "qualifies": {
+    "en": "Anyone in the city.",
+    "es": "Cualquier persona en la ciudad."
+   },
+   "bring": {
+    "en": "The exact location (nearest cross streets), what you see, and photos if it is safe.",
+    "es": "El lugar exacto (calles cercanas), lo que ve y fotos si es seguro."
+   },
+   "how": {
+    "en": "Online, or call 512-401-5000 and press 0. After hours: 512-260-4600, press 0.",
+    "es": "En línea, o llame al 512-401-5000 y marque 0. Fuera de horario: 512-260-4600, marque 0."
+   }
+  },
+  {
+   "id": "austin-energy",
+   "needs": [
+    "services"
+   ],
+   "roles": [
+    "power"
+   ],
+   "provider": "city",
+   "phone": "512-322-9100",
+   "url": "https://austinenergy.com/outages/report-outages/Outage-Alerts",
+   "source": "https://austinenergy.com/about/company-profile/directory",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "cities": [
+     "Austin"
+    ]
+   },
+   "name": {
+    "en": "Austin Energy: report a power outage or downed line",
+    "es": "Austin Energy: reportar un apagón o cable caído"
+   },
+   "why": {
+    "en": "Austin Energy's outage line. Customer service for bills is 512-494-9400.",
+    "es": "Línea de apagones de Austin Energy. Atención al cliente para facturas: 512-494-9400."
+   },
+   "qualifies": {
+    "en": "Austin Energy customers.",
+    "es": "Clientes de Austin Energy."
+   },
+   "bring": {
+    "en": "Your address or account number.",
+    "es": "Su dirección o número de cuenta."
+   },
+   "how": {
+    "en": "Call 512-322-9100. Stay far away from downed lines and call 911 if anyone is in danger.",
+    "es": "Llame al 512-322-9100. Aléjese de cables caídos y llame al 911 si alguien está en peligro."
+   }
+  },
+  {
+   "id": "austin-water",
+   "needs": [
+    "services",
+    "environment"
+   ],
+   "roles": [
+    "water"
+   ],
+   "provider": "city",
+   "phone": "512-972-1000",
+   "url": "https://www.austintexas.gov/water/contact",
+   "source": "https://www.austintexas.gov/water/contact",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "cities": [
+     "Austin"
+    ]
+   },
+   "name": {
+    "en": "Austin Water: 24/7 water and sewer emergencies",
+    "es": "Austin Water: emergencias de agua y drenaje 24/7"
+   },
+   "why": {
+    "en": "Report water main breaks, no water, or sewage backups any time.",
+    "es": "Reporte tuberías rotas, falta de agua o drenaje desbordado a cualquier hora."
+   },
+   "qualifies": {
+    "en": "Anyone in the Austin Water service area.",
+    "es": "Cualquier persona en el área de Austin Water."
+   },
+   "bring": {
+    "en": "The exact location.",
+    "es": "El lugar exacto."
+   },
+   "how": {
+    "en": "Call 512-972-1000, option 1, or 3-1-1.",
+    "es": "Llame al 512-972-1000, opción 1, o al 3-1-1."
+   }
+  },
+  {
+   "id": "texas-gas",
+   "needs": [
+    "services",
+    "environment"
+   ],
+   "roles": [
+    "gas"
+   ],
+   "provider": "company",
+   "phone": "800-959-5325",
+   "url": "https://www.texasgasservice.com",
+   "source": "https://www.texasgasservice.com/media/TGS/Inserts_Brochures/BillRights.pdf",
+   "checked": "2026-12-12",
+   "status": "verify",
+   "coverage": {
+    "counties": [
+     "Travis",
+     "Williamson",
+     "Hays",
+     "Bastrop",
+     "Caldwell"
+    ]
+   },
+   "name": {
+    "en": "Texas Gas Service: 24/7 gas leak line",
+    "es": "Texas Gas Service: línea de fugas de gas 24/7",
+    "vi": "Texas Gas Service: đường dây rò rỉ ga 24/7",
+    "zh": "Texas Gas Service：24 小时燃气泄漏热线",
+    "ar": "Texas Gas Service: خط تسرب الغاز على مدار الساعة"
+   },
+   "why": {
+    "en": "The gas company's emergency line. Call only after you are outside and safe. Customer service is 800-700-2443.",
+    "es": "Línea de emergencia de la compañía de gas. Llame solo cuando esté afuera y a salvo. Atención al cliente: 800-700-2443."
+   },
+   "qualifies": {
+    "en": "Anyone who smells gas. Your area may be served by a different gas company; 911 works everywhere.",
+    "es": "Cualquier persona que huela gas. Su zona podría tener otra compañía; el 911 funciona en todas partes."
+   },
+   "bring": {
+    "en": "Nothing. Leave first.",
+    "es": "Nada. Salga primero."
+   },
+   "how": {
+    "en": "From outside, call 800-959-5325 (800-959-LEAK).",
+    "es": "Desde afuera, llame al 800-959-5325.",
+    "vi": "Từ bên ngoài, gọi 800-959-5325.",
+    "zh": "到室外后拨打 800-959-5325。",
+    "ar": "من الخارج، اتصل بالرقم 800-959-5325."
+   }
+  },
+  {
+   "id": "tceq",
+   "needs": [
+    "environment"
+   ],
+   "roles": [
+    "pollution"
+   ],
+   "provider": "state",
+   "phone": "512-339-2929",
+   "url": "https://www.tceq.texas.gov",
+   "source": "https://www.tceq.texas.gov",
+   "checked": "2026-12-12",
+   "status": "open",
+   "coverage": {
+    "counties": [
+     "Travis",
+     "Williamson",
+     "Hays",
+     "Bastrop",
+     "Caldwell"
+    ]
+   },
+   "name": {
+    "en": "TCEQ Region 11 (Texas environmental agency, Austin office)",
+    "es": "TCEQ Región 11 (agencia ambiental de Texas, oficina de Austin)"
+   },
+   "why": {
+    "en": "The state agency that investigates pollution in creeks, air and soil. They can test water and find the source.",
+    "es": "La agencia estatal que investiga contaminación en arroyos, aire y suelo. Puede analizar el agua y buscar la fuente."
+   },
+   "qualifies": {
+    "en": "Anyone can report. You can stay anonymous.",
+    "es": "Cualquiera puede reportar. Puede ser anónimo."
+   },
+   "bring": {
+    "en": "Where and when you saw it, photos or video from a safe distance, any smell or color.",
+    "es": "Dónde y cuándo lo vio, fotos o video desde lejos, cualquier olor o color."
+   },
+   "how": {
+    "en": "Call 512-339-2929 (Austin office) or the statewide line 888-777-3186.",
+    "es": "Llame al 512-339-2929 (oficina de Austin) o a la línea estatal 888-777-3186."
+   }
+  },
+  {
+   "id": "jobs",
+   "phone": "512-381-4200",
+   "url": "https://www.wfscapitalarea.com",
+   "source": "https://www.findhelp.org/provider/Workforce-Solutions-Capital-Area-Workforce-Board-(WFS-Capital-Area)/947067",
+   "checked": "2026-12-12",
+   "provider": "nonprofit",
+   "status": "open",
+   "name": {
+    "en": "Free job search and training (Workforce Solutions Capital Area)",
+    "es": "Búsqueda de empleo y capacitación gratis (Workforce Solutions Capital Area)",
+    "vi": "Tìm việc và đào tạo miễn phí (Workforce Solutions Capital Area)",
+    "zh": "免费求职与培训（Workforce Solutions Capital Area）",
+    "ar": "بحث عن عمل وتدريب مجانًا (Workforce Solutions Capital Area)"
+   },
+   "why": {
+    "en": "Free help finding a job, workshops, job clubs and training, at career centers in Austin.",
+    "es": "Ayuda gratis para encontrar trabajo, talleres, clubes de empleo y capacitación en centros de carreras en Austin.",
+    "vi": "Giúp tìm việc miễn phí, hội thảo, câu lạc bộ tìm việc và đào tạo tại các trung tâm việc làm ở Austin.",
+    "zh": "在 Austin 的就业中心免费帮助找工作，提供讲座、求职俱乐部和职业培训。",
+    "ar": "مساعدة مجانية في إيجاد عمل وورش ونوادٍ للباحثين عن عمل وتدريب في مراكز التوظيف في أوستن."
+   },
+   "how": {
+    "en": "Call 512-381-4200 or visit 6505 Burleson Road. Mon–Fri, 8 a.m.–5 p.m.",
+    "es": "Llame al 512-381-4200 o visite 6505 Burleson Road. Lunes a viernes, 8 a.m. a 5 p.m.",
+    "vi": "Gọi 512-381-4200 hoặc đến 6505 Burleson Road. Thứ Hai–Thứ Sáu, 8 giờ sáng–5 giờ chiều.",
+    "zh": "拨打 512-381-4200 或前往 6505 Burleson Road。周一至周五，上午 8 点至下午 5 点。",
+    "ar": "اتصل بالرقم 512-381-4200 أو زر 6505 Burleson Road. من الاثنين إلى الجمعة، 8 صباحًا حتى 5 مساءً."
+   },
+   "needs": [
+    "work"
+   ],
+   "roles": [
+    "jobs"
+   ],
+   "coverage": {
+    "counties": [
+     "Travis"
+    ]
+   },
+   "qualifies": {
+    "en": "Anyone looking for work.",
+    "es": "Cualquier persona que busca trabajo."
+   },
+   "bring": {
+    "en": "Photo ID and a résumé if you have one.",
+    "es": "Identificación y currículum si lo tiene."
+   }
+  },
+  {
+   "id": "esl",
+   "phone": "",
+   "url": "https://library.austintexas.gov/nip/english-classes",
+   "source": "https://library.austintexas.gov/nip/english-classes",
+   "checked": "2026-12-12",
+   "provider": "nonprofit",
+   "status": "open",
+   "name": {
+    "en": "Free English classes",
+    "es": "Clases de inglés gratis",
+    "vi": "Lớp học tiếng Anh miễn phí",
+    "zh": "免费英语课",
+    "ar": "دروس إنجليزية مجانية"
+   },
+   "why": {
+    "en": "Austin Community College runs free ESL classes for adults. Austin Public Library has free \"Talk Time\" practice with no sign-up needed.",
+    "es": "Austin Community College ofrece clases de inglés (ESL) gratis para adultos. La Biblioteca Pública de Austin tiene práctica de conversación \"Talk Time\" gratis, sin inscripción.",
+    "vi": "Austin Community College có lớp ESL miễn phí cho người lớn. Thư viện Công cộng Austin có buổi luyện nói \"Talk Time\" miễn phí, không cần ghi danh.",
+    "zh": "Austin Community College 为成人提供免费 ESL 英语课。Austin 公共图书馆有免费的 \"Talk Time\" 口语练习，无需报名。",
+    "ar": "تقدم Austin Community College دروس إنجليزية (ESL) مجانية للكبار. وتوفر مكتبة أوستن العامة جلسات محادثة \"Talk Time\" مجانية دون تسجيل."
+   },
+   "how": {
+    "en": "See the library's list of free English classes, or ask at any Austin Public Library branch.",
+    "es": "Vea la lista de clases gratis de la biblioteca, o pregunte en cualquier sucursal.",
+    "vi": "Xem danh sách lớp miễn phí của thư viện, hoặc hỏi tại bất kỳ chi nhánh thư viện nào.",
+    "zh": "查看图书馆的免费英语课列表，或到任何一个图书馆分馆咨询。",
+    "ar": "اطلع على قائمة الدروس المجانية في المكتبة، أو اسأل في أي فرع."
+   },
+   "needs": [
+    "work"
+   ],
+   "roles": [
+    "english"
+   ],
+   "coverage": {
+    "counties": [
+     "Travis"
+    ]
+   },
+   "qualifies": {
+    "en": "Adults who want to learn English.",
+    "es": "Adultos que quieren aprender inglés."
+   },
+   "bring": {
+    "en": "Nothing for library Talk Time. ACC classes may ask for ID.",
+    "es": "Nada para Talk Time. Las clases de ACC pueden pedir identificación."
+   }
+  }
+ ]
+}
