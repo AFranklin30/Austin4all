@@ -1,23 +1,16 @@
 // Request handlers, kept separate from the HTTP server so tests can inject fakes.
 import { createHash } from 'node:crypto';
 import { checkArea, covers, OUTSIDE_AREA } from './area.js';
-import { classifyByRules, mergeClassification, stepsFor, ISSUES } from './triage.js';
+import { classifyByRules, mergeClassification, stepsFor, ISSUES, QUERIES } from './triage.js';
 import { redact } from './redact.js';
 import { LimitError } from './claude.js';
+import { createLiveFinder } from './live.js';
 
 const PHONE_RE = /(\+?1[\s.-]?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}|\b\d-\d-\d\b|\b(?:911|988)\b/g;
 
-const QUERIES = {
-  gas_leak: 'gas leak what to do emergency', crisis: 'mental health crisis line', flood_danger: 'flood safety turn around dont drown',
-  downed_line: 'report downed power line', eviction: 'eviction help tenant rights legal aid', homeless_risk: 'emergency shelter families rent assistance',
-  shutoff: 'utility shutoff help bill assistance', prescription: 'uninsured prescription help low cost clinic', creek_pollution: 'report creek pollution dead fish',
-  storm_drain: 'report blocked storm drain', unsafe_structure: 'report unsafe building code compliance', pothole: 'report pothole city',
-  power_outage: 'report power outage', water_problem: 'report water main break sewer', food: 'free food pantry SNAP help',
-  bills: 'utility bill assistance discount', health_general: 'low cost clinic uninsured', legal_general: 'free legal aid low income',
-  work: 'free job help English classes adults', transit: 'reduced bus fare low income', general: 'help for low income residents',
-};
 
-export function createApp({ registry, claude, tavily, scenarios }) {
+export function createApp({ registry, claude, tavily, scenarios, liveCachePath = null, log }) {
+  const finder = createLiveFinder({ registry, tavily, claude, cachePath: liveCachePath, ...(log ? { log } : {}) });
   const byId = new Map(registry.entries.map((e) => [e.id, e]));
 
   // Every phone number the app is allowed to show: registry fields and texts.
@@ -94,6 +87,17 @@ export function createApp({ registry, claude, tavily, scenarios }) {
     };
   }
 
+  // Live programs for issues already found by /api/report. Takes issue ids and
+  // the area only; the resident's own words are never sent here or to Tavily.
+  async function live({ issueIds = [], lang = 'en', area = {} } = {}) {
+    const where = checkArea(registry.serviceArea, area);
+    if (!where.ok) return { outside: true, message: OUTSIDE_AREA };
+    const ids = (Array.isArray(issueIds) ? issueIds : []).filter((id) => typeof id === 'string' && ISSUES[id]);
+    const place = where.city ? `${where.city} Texas` : `${where.county} County Texas`;
+    const safeLang = typeof lang === 'string' && /^[a-z]{2}$/.test(lang) ? lang : 'en';
+    return { area: where, ...(await finder.find({ issueIds: ids, place, lang: safeLang, area: where })) };
+  }
+
   async function draft({ message = '', lang = 'en', area = {}, contactId } = {}) {
     const where = checkArea(registry.serviceArea, area);
     if (!where.ok) return { outside: true, message: OUTSIDE_AREA };
@@ -134,7 +138,7 @@ export function createApp({ registry, claude, tavily, scenarios }) {
   }
 
   return {
-    report, draft, freshness, allowedPhones,
+    report, live, draft, freshness, allowedPhones,
     directory: (lang = 'en') => ({ lastChecked: registry.lastChecked, serviceArea: registry.serviceArea, todo: registry.todo, entries: registry.entries.map((e) => localize(e, lang)) }),
     scenarios: () => scenarios,
   };

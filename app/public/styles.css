@@ -94,3 +94,8 @@ h2 { margin: 0; font-size: 1.2rem; }
 .section { margin: 6px 0 0; font-size: 1rem; }
 .draft { margin-top: 10px; display: flex; flex-direction: column; gap: 6px; }
 .todo summary { cursor: pointer; color: var(--muted); }
+
+/* Live programs (found by Tavily + Claude, not yet on the checked list) */
+.card.live { border-style: dashed; border-color: var(--warn); }
+.live-note { background: var(--warn-soft); color: var(--warn); border-radius: var(--radius); padding: 8px 10px; font-size: 0.9rem; margin: 0 0 8px; }
+.live-section .card { margin-bottom: 10px; }
