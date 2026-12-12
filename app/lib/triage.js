@@ -30,7 +30,7 @@ export const ISSUES = {
   },
   crisis: {
     needs: ['crisis', 'health'], urgency: 'red', contacts: ['988', '@crisis-local', '911'],
-    keywords: ['suicide', 'kill myself', 'end my life', 'hurt myself', 'want to die', 'self harm', 'suicidio', 'matarme', 'quitarme la vida', 'hacerme daño', 'quiero morir', 'tự tử', 'muốn chết', 'tự làm hại', '自杀', '想死', '伤害自己', 'انتحار', 'أقتل نفسي', 'أريد أن أموت', 'إيذاء نفسي'],
+    keywords: ['suicide', 'kill myself', 'end my life', 'hurt myself', 'want to die', 'self harm', 'kill himself', 'kill herself', 'kill themselves', 'wants to die', 'take my own life', 'take his own life', 'take her own life', 'end it all', 'better off dead', "don't want to live", 'dont want to live', 'do not want to live', 'reason to live', 'reason to keep living', 'no point in living', 'not want to be alive',  'suicidio', 'matarme', 'matarse', 'se quiere matar', 'suicidarse', 'quitarse la vida', 'no quiero vivir', 'no quiere vivir', 'ganas de morir',  'quitarme la vida', 'hacerme daño', 'quiero morir', 'tự tử', 'muốn chết', 'không muốn sống',  'tự làm hại', '自杀', '想死', '不想活',  '伤害自己', 'انتحار', 'لا أريد أن أعيش',  'أقتل نفسي', 'أريد أن أموت', 'إيذاء نفسي'],
     steps: {
       en: ['If someone is in danger right now, call 911.', 'Call or text 988 any time. It is free and private.', 'Stay with the person if you can, and remove things they could use to hurt themselves.'],
       es: ['Si alguien está en peligro ahora mismo, llame al 911.', 'Llame o envíe un mensaje al 988 a cualquier hora. Es gratis y privado.', 'Quédese con la persona si puede y retire objetos que pueda usar para hacerse daño.'],
@@ -41,7 +41,7 @@ export const ISSUES = {
   },
   flood_danger: {
     needs: ['environment', 'services'], urgency: 'red', contacts: ['911', '@city-services'],
-    keywords: ['water coming in', 'water in my house', 'water rising', 'trapped', 'car in water', 'inundando mi casa', 'agua entrando', 'agua subiendo', 'atrapado', 'nước vào nhà', 'nước dâng', 'bị kẹt', '水进屋', '水位上涨', '被困', 'المياه تدخل', 'ارتفاع المياه', 'محاصر'],
+    keywords: ['water coming in', 'water in my house', 'water rising', 'water is rising', 'rising fast', 'rising water', 'coming toward the house', 'coming into the house', 'flash flood',  'trapped', 'car in water', 'inundando mi casa', 'agua entrando', 'agua subiendo', 'el agua sube', 'sube el agua', 'se está inundando',  'atrapado', 'nước vào nhà', 'nước dâng', 'nước lên nhanh',  'bị kẹt', '水进屋', '水位上涨', '被困', 'المياه تدخل', 'ارتفاع المياه', 'محاصر'],
     steps: {
       en: ['Move to higher ground now. Never walk or drive through flood water: turn around, don\'t drown.', 'Call 911 if anyone is trapped or water is rising.', 'Stay away from power lines and electrical outlets near water.'],
       es: ['Suba a un lugar alto ahora. Nunca camine ni maneje por agua de inundación.', 'Llame al 911 si alguien está atrapado o el agua sigue subiendo.', 'Aléjese de cables eléctricos y enchufes cerca del agua.'],
